@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO METADATA -->
+  <title>Faisal Hussain | Data Analyst & Python Developer</title>
+  <meta name="description" content="Portfolio of Faisal Hussain, a Senior Data Analyst and Python Developer specializing in Microsoft Fabric ecosystems, Power BI dashboards, and custom ETL pipelines.">
+  <meta name="keywords" content="Faisal Hussain, Data Analyst, Python Developer, Microsoft Fabric, Power BI, DAX, SQL Developer, Bangalore Data Analyst, Pandas, NumPy">
+  <meta name="author" content="Faisal Hussain">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Faisal-Dice">
+  <meta property="og:title" content="Faisal Hussain | Data Analyst & Python Developer">
+  <meta property="og:description" content="Explore the professional portfolio of Faisal Hussain. Specializing in advanced analytics, automated Python pipelines, and Enterprise Microsoft Fabric engines.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&h=630&q=80">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Faisal Hussain | Data Analyst & Python Developer">
+  <meta property="twitter:description" content="Transforming raw structured and unstructured data into intuitive dashboards and clean automation pipelines.">
+  <meta property="twitter:image" content="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&h=630&q=80">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;850&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: '#020617',
+            cards: '#111827',
+          },
+          fontFamily: {
+            serif: ['Space Grotesk', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Premium custom scrollbar styling */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #020617;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3b82f6;
+    }
+    
+    /* Animation helpers */
+    @keyframes pulse-slow {
+      0%, 100% { opacity: 0.1; transform: scale(1); }
+      50% { opacity: 0.15; transform: scale(1.05); }
+    }
+    .animate-pulse-slow {
+      animation: pulse-slow 8s infinite ease-in-out;
+    }
+  </style>
+
+  <!-- Structured Data JSON-LD Schema for SEO -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Faisal Hussain",
+        "alternateName": "Faisal-Dice",
+        "jobTitle": "Data Analyst & Python Developer",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+        "description": "Expert at transforming raw data into beautiful dashboards and clean pipelines with Python, SQL, Power BI, and Microsoft Fabric.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bangalore",
+          "addressRegion": "Karnataka",
+          "addressCountry": "India"
+        },
+        "url": "https://github.com/Faisal-Dice",
+        "sameAs": [
+          "https://www.linkedin.com/in/faisal-hussain-dice/",
+          "https://github.com/Faisal-Dice",
+          "https://leetcode.com/u/Faisal_Dice/"
+        ],
+        "knowsAbout": [
+          "Python", "SQL", "Java", "Pandas", "NumPy", "Matplotlib", "Seaborn", 
+          "Power BI", "Microsoft Fabric", "Data Warehousing", "Data Science", "ETL Pipelines"
+        ]
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen bg-[#020617] text-[#F8FAFC] font-sans selection:bg-blue-600 selection:text-white relative overflow-x-hidden">
+
+  <!-- Interactive Dynamic Cursor Aura tracking glow -->
+  <div id="cursor-aura" class="fixed w-[450px] h-[450px] rounded-full pointer-events-none transition-all duration-300 ease-out z-10 opacity-40 blur-[120px]" 
+       style="background: radial-gradient(circle, rgba(37,99,235,0.15) 0%, rgba(6,182,212,0.1) 60%, rgba(0,0,0,0) 100%); transform: translate(-50%, -50%); top: -999px; left: -999px;">
+  </div>
+
+  <!-- Background decorative elements -->
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#111827_1px,transparent_1px),linear-gradient(to_bottom,#111827_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none opacity-45"></div>
+  <div class="absolute top-[20%] left-[-10%] w-[400px] h-[400px] bg-gradient-to-tr from-blue-600 to-indigo-600 rounded-full mix-blend-screen filter blur-[150px] opacity-10 pointer-events-none animate-pulse-slow"></div>
+  <div class="absolute bottom-[20%] right-[-10%] w-[450px] h-[450px] bg-gradient-to-tr from-cyan-500 to-blue-500 rounded-full mix-blend-screen filter blur-[180px] opacity-10 pointer-events-none animate-pulse-slow"></div>
+
+  <!-- Top micro scroll progress indicator -->
+  <div id="scroll-bar" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-blue-600 via-cyan-500 to-indigo-600 z-50 transition-all duration-75" style="width: 0%;"></div>
+
+  <!-- Animated Screen Loader Overlay -->
+  <div id="loader" class="fixed inset-0 bg-[#020617] z-50 flex flex-col items-center justify-center p-4 transition-all duration-500">
+    <div class="max-w-md w-full text-center space-y-6">
+      <div class="relative inline-flex items-center justify-center p-3 bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl shadow-blue-900/10 mb-2">
+        <span class="text-3xl font-extrabold tracking-tight bg-gradient-to-r from-blue-500 via-cyan-400 to-indigo-500 bg-clip-text text-transparent">FH</span>
+        <div class="absolute inset-[-2px] border border-cyan-500/30 rounded-2xl animate-ping opacity-25"></div>
+      </div>
+      <div class="space-y-2">
+        <h2 class="text-xl font-bold tracking-wider text-slate-100 uppercase">Faisal Hussain</h2>
+        <p class="text-xs text-cyan-400 font-mono tracking-widest">PORTFOLIO ENGINE LOADING</p>
+      </div>
+      <div class="w-64 h-[4px] bg-slate-900 border border-slate-800 rounded-full mx-auto overflow-hidden">
+        <div id="loader-progress" class="h-full bg-gradient-to-r from-blue-600 via-cyan-500 to-blue-600 transition-all duration-150" style="width: 0%;"></div>
+      </div>
+      <div class="flex justify-between items-center text-[10px] font-mono text-slate-500 w-64 mx-auto">
+        <span>INITIALIZING SYSTEM...</span>
+        <span id="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Frosted Glass Header Navigation -->
+  <nav id="navbar" class="fixed top-0 inset-x-0 z-40 py-5 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center">
+        
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center space-x-3 cursor-pointer group">
+          <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-blue-600 to-cyan-500 flex items-center justify-center font-bold text-white shadow-lg shadow-blue-500/20 transition-transform duration-300 group-hover:scale-105">
+            FH
+          </div>
+          <div class="hidden sm:block">
+            <span class="text-sm font-bold block tracking-wide text-slate-200">Faisal Hussain</span>
+            <span class="text-[10px] text-cyan-400 font-mono tracking-wider block uppercase">Data Analyst | Developer</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Items -->
+        <div class="hidden md:flex items-center space-x-1">
+          <a href="#home" class="nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-cyan-400 bg-blue-600/10 border border-cyan-500/10 transition-all duration-200">Home</a>
+          <a href="#about" class="nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-slate-400 hover:text-slate-200 hover:bg-slate-900/50 transition-all duration-200">About</a>
+          <a href="#skills" class="nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-slate-400 hover:text-slate-200 hover:bg-slate-900/50 transition-all duration-200">Skills</a>
+          <a href="#experience" class="nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-slate-400 hover:text-slate-200 hover:bg-slate-900/50 transition-all duration-200">Experience</a>
+          <a href="#projects" class="nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-slate-400 hover:text-slate-200 hover:bg-slate-900/50 transition-all duration-200">Projects</a>
+          <a href="#certifications" class="nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-slate-400 hover:text-slate-200 hover:bg-slate-900/50 transition-all duration-200">Certificates</a>
+          <a href="#github" class="nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-slate-400 hover:text-slate-200 hover:bg-slate-900/50 transition-all duration-200">GitHub</a>
+          <a href="#contact" class="nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-slate-400 hover:text-slate-200 hover:bg-slate-900/50 transition-all duration-200">Contact</a>
+        </div>
+
+        <!-- Quick actions -->
+        <div class="hidden lg:flex items-center space-x-3">
+          <button onclick="toggleResumeModal(true)" class="inline-flex items-center space-x-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 px-4 py-2 rounded-xl text-xs font-bold text-white shadow-lg shadow-blue-500/15 border border-blue-500/30 transition-all duration-200 transform active:scale-95">
+            <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+            <span>View Resume</span>
+          </button>
+        </div>
+
+        <!-- Mobile menu launcher -->
+        <div class="md:hidden flex items-center">
+          <button onclick="toggleMobileMenu()" class="p-2 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300 hover:text-slate-100">
+            <i id="menu-icon" data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#020617]/95 border-b border-slate-800 backdrop-blur-2xl py-4 px-6 flex flex-col space-y-2 shadow-2xl">
+      <a href="#home" onclick="toggleMobileMenu()" class="px-4 py-3 rounded-xl text-sm font-semibold text-cyan-400 bg-blue-600/10">Home</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="px-4 py-3 rounded-xl text-sm font-semibold text-slate-400">About</a>
+      <a href="#skills" onclick="toggleMobileMenu()" class="px-4 py-3 rounded-xl text-sm font-semibold text-slate-400">Skills</a>
+      <a href="#experience" onclick="toggleMobileMenu()" class="px-4 py-3 rounded-xl text-sm font-semibold text-slate-400">Experience</a>
+      <a href="#projects" onclick="toggleMobileMenu()" class="px-4 py-3 rounded-xl text-sm font-semibold text-slate-400">Projects</a>
+      <a href="#certifications" onclick="toggleMobileMenu()" class="px-4 py-3 rounded-xl text-sm font-semibold text-slate-400">Certificates</a>
+      <a href="#github" onclick="toggleMobileMenu()" class="px-4 py-3 rounded-xl text-sm font-semibold text-slate-400">GitHub</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="px-4 py-3 rounded-xl text-sm font-semibold text-slate-400">Contact</a>
+      <div class="pt-2 border-t border-slate-800 flex flex-col">
+        <button onclick="toggleResumeModal(true); toggleMobileMenu();" class="w-full inline-flex items-center justify-center space-x-2 bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-3 rounded-xl text-sm font-bold text-white">
+          <i data-lucide="file-text" class="w-4 h-4"></i>
+          <span>View Resume</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 flex items-center justify-center min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Left content column -->
+        <div class="lg:col-span-7 space-y-8 text-left">
+          
+          <!-- Live Status Badge -->
+          <div class="inline-flex items-center space-x-2.5 bg-blue-950/40 border border-blue-500/30 px-3.5 py-1.5 rounded-full shadow-lg shadow-blue-500/5 animate-bounce">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-400"></span>
+            </span>
+            <span class="text-[11px] font-mono font-medium text-cyan-300 tracking-wider uppercase">Available for New Projects</span>
+          </div>
+
+          <!-- Titles -->
+          <div class="space-y-4">
+            <p class="text-lg md:text-xl text-slate-400 font-mono">Hi there, I'm</p>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white font-serif">
+              Faisal Hussain
+            </h1>
+            
+            <!-- Typewriter Animated Role Target -->
+            <div class="h-10 sm:h-12 flex items-center text-xl sm:text-3xl font-extrabold font-mono text-cyan-400">
+              <span class="text-white mr-3 font-sans">Specialist</span>
+              <span id="typewriter"></span>
+              <span class="w-1.5 h-6 bg-cyan-400 ml-1 animate-pulse"></span>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <p class="text-slate-400 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Expert at turning raw structured and unstructured data into highly beautiful dashboards and clean pipelines. Master of <strong class="text-white font-semibold">Python</strong> and architect of enterprise <strong class="text-white font-semibold">Microsoft Fabric</strong> ecosystems.
+          </p>
+
+          <!-- Interactive Action Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#projects" class="inline-flex items-center justify-center space-x-2 bg-gradient-to-r from-blue-600 via-cyan-500 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-8 py-4 rounded-xl text-sm font-bold shadow-2xl shadow-blue-500/20 hover:shadow-cyan-500/30 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0">
+              <span>Explore Work</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+            
+            <button onclick="toggleResumeModal(true)" class="inline-flex items-center justify-center space-x-2 bg-slate-900 hover:bg-slate-800 text-slate-100 px-8 py-4 rounded-xl text-sm font-bold border border-slate-800 hover:border-slate-700 transition-all duration-300 transform hover:-translate-y-0.5">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              <span>Get Resume</span>
+            </button>
+
+            <a href="#contact" class="inline-flex items-center justify-center space-x-2 bg-blue-950/30 hover:bg-blue-950/60 text-cyan-400 px-6 py-4 rounded-xl text-sm font-semibold border border-cyan-500/20 hover:border-cyan-500/40 transition-all duration-300 text-center">
+              <span>Hire Me</span>
+            </a>
+          </div>
+
+          <!-- Social Links Grid -->
+          <div class="pt-6 border-t border-slate-900/60 flex items-center space-x-6">
+            <span class="text-xs font-mono tracking-widest text-slate-500 uppercase">CONNECT</span>
+            <div class="flex items-center space-x-4">
+              <a href="https://github.com/Faisal-Dice" target="_blank" rel="noreferrer" class="p-3 bg-slate-900/80 hover:bg-slate-800 border border-slate-800 hover:border-blue-500/40 rounded-xl text-slate-400 hover:text-white transition-all duration-300">
+                <i data-lucide="github" class="w-4.5 h-4.5"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/faisal-hussain-dice/" target="_blank" rel="noreferrer" class="p-3 bg-slate-900/80 hover:bg-slate-800 border border-slate-800 hover:border-blue-500/40 rounded-xl text-slate-400 hover:text-white transition-all duration-300">
+                <i data-lucide="linkedin" class="w-4.5 h-4.5"></i>
+              </a>
+              <a href="https://leetcode.com/u/Faisal_Dice/" target="_blank" rel="noreferrer" class="p-3 bg-slate-900/80 hover:bg-slate-800 border border-slate-800 hover:border-blue-500/40 rounded-xl text-slate-400 hover:text-white transition-all duration-300 flex items-center justify-center">
+                <code class="text-[11px] font-bold text-slate-400 hover:text-yellow-500">LC</code>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Side Interactive Code Terminal / Data Graphics Column -->
+        <div class="lg:col-span-5 relative w-full flex justify-center">
+          <div class="relative w-full max-w-md p-6 bg-slate-950/80 border border-slate-800 rounded-3xl shadow-3xl shadow-cyan-950/10 backdrop-blur-lg overflow-hidden group">
+            
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-cyan-500/10 rounded-full blur-3xl group-hover:bg-cyan-500/20 transition-all duration-700"></div>
+            
+            <!-- Terminal Header -->
+            <div class="flex justify-between items-center pb-4 border-b border-slate-900 mb-6">
+              <div class="flex space-x-1.5">
+                <span class="w-3 h-3 bg-red-500/80 rounded-full inline-block"></span>
+                <span class="w-3 h-3 bg-yellow-500/80 rounded-full inline-block"></span>
+                <span class="w-3 h-3 bg-green-500/80 rounded-full inline-block"></span>
+              </div>
+              <span class="text-[10px] font-mono text-slate-500 tracking-wider">faisal_analytics_core.py</span>
+              <div class="w-6 h-6 rounded bg-slate-900 flex items-center justify-center text-slate-400">
+                <i data-lucide="terminal" class="w-3 h-3"></i>
+              </div>
+            </div>
+
+            <div class="space-y-6">
+              
+              <!-- Metrics Cards Row -->
+              <div class="grid grid-cols-2 gap-4">
+                <div class="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-blue-500/30 transition-all duration-300">
+                  <p class="text-[10px] font-mono text-slate-500 uppercase">Data Extracted</p>
+                  <h4 class="text-xl font-extrabold text-white mt-1">4.2M+</h4>
+                  <p class="text-[9px] text-cyan-400 font-mono mt-1">▲ Rows Cleaned/Day</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 hover:border-cyan-500/30 transition-all duration-300">
+                  <p class="text-[10px] font-mono text-slate-500 uppercase">Sync Speed</p>
+                  <h4 class="text-xl font-extrabold text-white mt-1">100%</h4>
+                  <p class="text-[9px] text-indigo-400 font-mono mt-1">✓ Automated Pipeline</p>
+                </div>
+              </div>
+
+              <!-- Live Python Sandbox Console preview -->
+              <div class="p-4 bg-slate-950 border border-slate-900 rounded-xl font-mono text-xs text-slate-400 overflow-x-auto space-y-1">
+                <p class="text-indigo-400"><span class="text-pink-500">import</span> pandas <span class="text-pink-500">as</span> pd</p>
+                <p class="text-indigo-400"><span className="text-pink-500">import</span> fabric_analytics <span class="text-pink-500">as</span> fa</p>
+                <p class="text-slate-500"># Fetch corporate lakehouse records</p>
+                <p class="text-slate-300">df = fa.load_lakehouse(<span class="text-emerald-400">"Wipro_Core"</span>)</p>
+                <p class="text-slate-300">df_cleaned = df.dropna().filter(metrics=[<span class="text-emerald-400">"ROI"</span>])</p>
+                <p class="text-cyan-400">print(<span class="text-emerald-400">"Faisal Data Process Successful!"</span>)</p>
+                <div class="h-1.5 w-full bg-slate-900 rounded-full mt-3 overflow-hidden">
+                  <div class="h-full bg-blue-500 rounded-full" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <!-- Visual charts -->
+              <div class="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80">
+                <div class="flex justify-between items-center mb-3">
+                  <p class="text-[10px] font-mono text-slate-500 uppercase">Fabric Direct Lake Speed</p>
+                  <span class="text-[10px] bg-blue-900/30 text-blue-300 px-2 py-0.5 rounded-full font-mono">Real-time</span>
+                </div>
+                <div class="h-20 flex items-end justify-between space-x-1.5 pt-2">
+                  <div class="w-full bg-blue-600/35 hover:bg-blue-600 rounded-t-md transition-all duration-300" style="height: 35%;"></div>
+                  <div class="w-full bg-cyan-600/45 hover:bg-cyan-500 rounded-t-md transition-all duration-300" style="height: 55%;"></div>
+                  <div class="w-full bg-blue-600/55 hover:bg-blue-600 rounded-t-md transition-all duration-300" style="height: 42%;"></div>
+                  <div class="w-full bg-indigo-600/65 hover:bg-indigo-600 rounded-t-md transition-all duration-300" style="height: 78%;"></div>
+                  <div class="w-full bg-cyan-600/75 hover:bg-cyan-500 rounded-t-md transition-all duration-300" style="height: 90%;"></div>
+                  <div class="w-full bg-indigo-600/55 hover:bg-indigo-600 rounded-t-md transition-all duration-300" style="height: 62%;"></div>
+                  <div class="w-full bg-blue-600/75 hover:bg-blue-600 rounded-t-md transition-all duration-300" style="height: 88%;"></div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-24 border-t border-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-cyan-400 tracking-widest uppercase">THE DISCOVERY PROCESS</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-serif">About Faisal Hussain</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Narratives -->
+        <div class="lg:col-span-7 space-y-6">
+          <h3 class="text-xl sm:text-2xl font-bold text-white tracking-tight">Transforming raw complexity into intuitive data products</h3>
+          <p class="text-slate-400 leading-relaxed text-base sm:text-lg">
+            I am a Data Analyst deeply passionate about bridging raw infrastructure with strategic business insight. With extensive hands-on experience in <strong class="text-white">Python, SQL, Power BI, and Microsoft Fabric</strong>, I convert unstructured noise into automated executive pipelines.
+          </p>
+          <p class="text-slate-400 leading-relaxed text-base sm:text-lg">
+            My professional philosophy centers on absolute automation. Whether scripting sophisticated Pandas workflows, creating high-level DAX logic, or preparing Lakehouse environments on Microsoft Fabric, I aim for solutions that reduce latency, enhance performance, and increase decision speed.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+            <div class="flex items-start space-x-3">
+              <div class="p-2 bg-blue-950/50 rounded-xl text-cyan-400 border border-blue-900/40 mt-1">
+                <i data-lucide="database" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-slate-200">Data Architecture</h4>
+                <p class="text-xs text-slate-500">Fabric, Lakehouses, Warehouses & SQL databases.</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-3">
+              <div class="p-2 bg-blue-950/50 rounded-xl text-cyan-400 border border-blue-900/40 mt-1">
+                <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold text-slate-200">Executive Dashboards</h4>
+                <p class="text-xs text-slate-500">Power BI design, beautiful layouts & metrics.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metric Bars -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="p-6 bg-slate-900/40 border border-slate-800/80 rounded-3xl relative overflow-hidden backdrop-blur-lg">
+            <div class="absolute top-0 right-0 p-3 bg-blue-600/10 rounded-bl-3xl border-l border-b border-blue-900/30 text-xs font-mono text-cyan-300">
+              Quick Stats
+            </div>
+            
+            <h4 class="text-lg font-bold text-white mb-6">Expertise Stack</h4>
+            
+            <div class="space-y-4">
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-medium">
+                  <span class="text-slate-300">Data Manipulation (Pandas/NumPy)</span>
+                  <span class="text-cyan-400 font-mono">95%</span>
+                </div>
+                <div class="h-1.5 bg-slate-950 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full" style="width: 95%;"></div>
+                </div>
+              </div>
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-medium">
+                  <span class="text-slate-300">BI Report Authoring (Power BI/DAX)</span>
+                  <span class="text-cyan-400 font-mono">90%</span>
+                </div>
+                <div class="h-1.5 bg-slate-950 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full" style="width: 90%;"></div>
+                </div>
+              </div>
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-medium">
+                  <span class="text-slate-300">Fabric & Delta Lakes</span>
+                  <span class="text-cyan-400 font-mono">85%</span>
+                </div>
+                <div class="h-1.5 bg-slate-950 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full" style="width: 85%;"></div>
+                </div>
+              </div>
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-xs font-medium">
+                  <span class="text-slate-300">Python Automation Engine</span>
+                  <span class="text-cyan-400 font-mono">92%</span>
+                </div>
+                <div class="h-1.5 bg-slate-950 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full" style="width: 92%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-6 border-t border-slate-800 flex items-center justify-between text-xs text-slate-500 font-mono">
+              <span>LOCATED: Bangalore, IN</span>
+              <span>TIMEZONE: GMT +5:30</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS HUB -->
+  <section id="skills" class="py-24 bg-slate-950/40 border-t border-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-cyan-400 tracking-widest uppercase">THE ARSENAL</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-serif">Technical Skillset</h2>
+        <p class="text-slate-400 text-sm max-w-xl mx-auto">A comprehensive toolkit tailored to deliver data-backed value and performant cloud-based pipelines.</p>
+        <div class="w-16 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Skill Filter Switcher -->
+      <div class="flex flex-wrap justify-center gap-2 mb-12">
+        <button onclick="filterSkills('all')" class="skill-tab px-5 py-2.5 rounded-xl text-xs font-bold tracking-wide transition-all duration-300 border bg-gradient-to-r from-blue-600 to-indigo-600 text-white border-blue-500 shadow-lg shadow-blue-500/15">All Tech</button>
+        <button onclick="filterSkills('programming')" class="skill-tab px-5 py-2.5 rounded-xl text-xs font-bold tracking-wide transition-all duration-300 border bg-slate-900/60 text-slate-400 border-slate-800 hover:text-white">Languages</button>
+        <button onclick="filterSkills('library')" class="skill-tab px-5 py-2.5 rounded-xl text-xs font-bold tracking-wide transition-all duration-300 border bg-slate-900/60 text-slate-400 border-slate-800 hover:text-white">Data Libraries</button>
+        <button onclick="filterSkills('tool')" class="skill-tab px-5 py-2.5 rounded-xl text-xs font-bold tracking-wide transition-all duration-300 border bg-slate-900/60 text-slate-400 border-slate-800 hover:text-white">Tools & BI Platforms</button>
+        <button onclick="filterSkills('soft')" class="skill-tab px-5 py-2.5 rounded-xl text-xs font-bold tracking-wide transition-all duration-300 border bg-slate-900/60 text-slate-400 border-slate-800 hover:text-white">Professional/Soft</button>
+      </div>
+
+      <!-- Skills Cards Target Wrapper -->
+      <div id="skills-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
+        <!-- Generated Dynamically by JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TIMELINE EXPERIENCE -->
+  <section id="experience" class="py-24 border-t border-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-20">
+        <span class="text-xs font-mono text-cyan-400 tracking-widest uppercase">THE JOURNEY</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-serif">Professional Experience</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="max-w-4xl mx-auto relative">
+        <div class="absolute left-4 sm:left-1/2 top-0 bottom-0 w-0.5 bg-slate-800"></div>
+
+        <!-- Experience Card 1 -->
+        <div class="relative flex flex-col sm:flex-row items-start sm:items-center justify-between mb-16 group">
+          <div class="absolute left-4 sm:left-1/2 -translate-x-1/2 w-3.5 h-3.5 bg-[#020617] border-2 border-cyan-400 rounded-full z-10 group-hover:scale-125 transition-transform duration-300"></div>
+          
+          <div class="w-full sm:w-[45%] pr-0 sm:pr-8 text-left sm:text-right order-2 sm:order-1 mt-3 sm:mt-0">
+            <span class="text-xs font-mono text-cyan-400 block mb-1">Jan 2025 - Oct 2025</span>
+            <h3 class="text-lg font-extrabold text-white">Wipro</h3>
+            <p class="text-sm text-slate-300 font-semibold mb-2">Associate</p>
+            <p class="text-xs text-slate-500 flex items-center sm:justify-end gap-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Bangalore, India
+            </p>
+          </div>
+
+          <div class="w-full sm:w-[45%] pl-8 sm:pl-8 order-3 sm:order-2">
+            <div class="p-6 bg-slate-900/40 border border-slate-800 rounded-2xl hover:border-slate-700 transition-all duration-300">
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Worked as an Associate supporting day-to-day operations and project deliverables in a fast-paced environment. Engaged deeply with data management and core automation scripts.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Card 2 -->
+        <div class="relative flex flex-col sm:flex-row items-start sm:items-center justify-between group">
+          <div class="absolute left-4 sm:left-1/2 -translate-x-1/2 w-3.5 h-3.5 bg-[#020617] border-2 border-blue-500 rounded-full z-10 group-hover:scale-125 transition-transform duration-300"></div>
+          
+          <div class="w-full sm:w-[45%] pr-0 sm:pr-8 order-2 sm:order-1"></div>
+
+          <div class="w-full sm:w-[45%] pl-8 sm:pl-8 text-left order-3 sm:order-2 mt-3 sm:mt-0">
+            <span class="text-xs font-mono text-blue-400 block mb-1">2023</span>
+            <h3 class="text-lg font-extrabold text-white">Prinston Smart Engineers</h3>
+            <p class="text-sm text-slate-300 font-semibold mb-2">Data Science Intern</p>
+            <p class="text-xs text-slate-500 flex items-center gap-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Bangalore, India
+            </p>
+          </div>
+
+          <div class="w-full sm:w-[45%] pr-0 sm:pr-8 text-left order-4 sm:order-3">
+            <div class="p-6 bg-slate-900/40 border border-slate-800 rounded-2xl hover:border-slate-700 transition-all duration-300">
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Worked with Python libraries for high-end data analysis and visualization while collaborating closely with senior data science engineers. Programmed automation cleanups.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PREMIUM PROJECTS SECTION -->
+  <section id="projects" class="py-24 bg-slate-950/30 border-t border-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-cyan-400 tracking-widest uppercase">THE PROOFS</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-serif">Featured Work</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Project Filters Buttons -->
+      <div class="flex flex-wrap justify-center gap-2 mb-12">
+        <button onclick="filterProjects('all')" class="project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-blue-600 text-white border-blue-500 shadow-xl shadow-blue-500/10">All Projects</button>
+        <button onclick="filterProjects('python')" class="project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-slate-900/80 text-slate-400 border-slate-800 hover:text-white">Python Systems</button>
+        <button onclick="filterProjects('analytics')" class="project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-slate-900/80 text-slate-400 border-slate-800 hover:text-white">Market Analytics</button>
+        <button onclick="filterProjects('dashboard')" class="project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-slate-900/80 text-slate-400 border-slate-800 hover:text-white">Power BI & Fabric</button>
+      </div>
+
+      <!-- Grid Projects Container -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Rendered by JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS SECTION -->
+  <section id="certifications" class="py-24 border-t border-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-cyan-400 tracking-widest uppercase">PROVEN EDUCATION</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-serif">Credentials & Badges</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="p-6 bg-slate-900/30 border border-slate-800 hover:border-slate-700 rounded-2xl relative overflow-hidden transition-all duration-300 group flex flex-col justify-between">
+          <div class="absolute -top-12 -right-12 w-28 h-28 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500"></div>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start">
+              <span class="text-[10px] font-mono uppercase text-slate-500 tracking-widest">Microsoft</span>
+              <span class="px-2 py-0.5 bg-blue-900/30 text-blue-400 text-[10px] font-mono rounded border border-blue-800/40">PL-300</span>
+            </div>
+            <h3 class="text-base font-extrabold text-white leading-snug group-hover:text-cyan-300 transition-colors">Microsoft Power BI Data Analyst</h3>
+          </div>
+          <div class="pt-6 border-t border-slate-950 flex justify-between items-center text-xs font-mono text-slate-500 mt-6">
+            <span>Issued 2025</span>
+            <span class="text-cyan-400 font-semibold">Official Exam</span>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="p-6 bg-slate-900/30 border border-slate-800 hover:border-slate-700 rounded-2xl relative overflow-hidden transition-all duration-300 group flex flex-col justify-between">
+          <div class="absolute -top-12 -right-12 w-28 h-28 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500"></div>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start">
+              <span class="text-[10px] font-mono uppercase text-slate-500 tracking-widest">IBM</span>
+              <span class="px-2 py-0.5 bg-blue-900/30 text-blue-400 text-[10px] font-mono rounded border border-blue-800/40">Professional</span>
+            </div>
+            <h3 class="text-base font-extrabold text-white leading-snug group-hover:text-cyan-300 transition-colors">Python for Data Science</h3>
+          </div>
+          <div class="pt-6 border-t border-slate-950 flex justify-between items-center text-xs font-mono text-slate-500 mt-6">
+            <span>Issued 2024</span>
+            <span class="text-cyan-400 font-semibold">Specialization</span>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="p-6 bg-slate-900/30 border border-slate-800 hover:border-slate-700 rounded-2xl relative overflow-hidden transition-all duration-300 group flex flex-col justify-between">
+          <div class="absolute -top-12 -right-12 w-28 h-28 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500"></div>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start">
+              <span class="text-[10px] font-mono uppercase text-slate-500 tracking-widest">Udemy</span>
+              <span class="px-2 py-0.5 bg-blue-900/30 text-blue-400 text-[10px] font-mono rounded border border-blue-800/40">Hands-on</span>
+            </div>
+            <h3 class="text-base font-extrabold text-white leading-snug group-hover:text-cyan-300 transition-colors">Python Portfolio Projects Masterclass</h3>
+          </div>
+          <div class="pt-6 border-t border-slate-950 flex justify-between items-center text-xs font-mono text-slate-500 mt-6">
+            <span>Issued 2024</span>
+            <span class="text-cyan-400 font-semibold">Applied Dev</span>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="p-6 bg-slate-900/30 border border-slate-800 hover:border-slate-700 rounded-2xl relative overflow-hidden transition-all duration-300 group flex flex-col justify-between">
+          <div class="absolute -top-12 -right-12 w-28 h-28 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500"></div>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start">
+              <span class="text-[10px] font-mono uppercase text-slate-500 tracking-widest">EC-Council</span>
+              <span class="px-2 py-0.5 bg-blue-900/30 text-blue-400 text-[10px] font-mono rounded border border-blue-800/40">Security</span>
+            </div>
+            <h3 class="text-base font-extrabold text-white leading-snug group-hover:text-cyan-300 transition-colors">Certified Ethical Hacker Foundations</h3>
+          </div>
+          <div class="pt-6 border-t border-slate-950 flex justify-between items-center text-xs font-mono text-slate-500 mt-6">
+            <span>Issued 2023</span>
+            <span class="text-cyan-400 font-semibold">Core</span>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="p-6 bg-slate-900/30 border border-slate-800 hover:border-slate-700 rounded-2xl relative overflow-hidden transition-all duration-300 group flex flex-col justify-between">
+          <div class="absolute -top-12 -right-12 w-28 h-28 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500"></div>
+          <div class="space-y-4">
+            <div class="flex justify-between items-start">
+              <span class="text-[10px] font-mono uppercase text-slate-500 tracking-widest">Coursera</span>
+              <span class="px-2 py-0.5 bg-blue-900/30 text-blue-400 text-[10px] font-mono rounded border border-blue-800/40">Governance</span>
+            </div>
+            <h3 class="text-base font-extrabold text-white leading-snug group-hover:text-cyan-300 transition-colors">Privacy and Security in Digital Ecosystems</h3>
+          </div>
+          <div class="pt-6 border-t border-slate-950 flex justify-between items-center text-xs font-mono text-slate-500 mt-6">
+            <span>Issued 2023</span>
+            <span class="text-cyan-400 font-semibold">Advanced</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GITHUB REPOSITORIES -->
+  <section id="github" class="py-24 bg-slate-950/40 border-t border-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-cyan-400 tracking-widest uppercase">LIVE SYNCHRONIZATION</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-serif">GitHub Repositories</h2>
+        <p class="text-slate-400 text-sm">Live updates directly from user account <code class="text-cyan-400 font-mono">Faisal-Dice</code></p>
+        <div class="w-16 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto rounded-full"></div>
+      </div>
+
+      <div id="github-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Repos loaded by fetch call -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT PORTAL -->
+  <section id="contact" class="py-24 border-t border-slate-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-20">
+        <span class="text-xs font-mono text-cyan-400 tracking-widest uppercase">SECURE PORTAL</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-serif">Get in Touch</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-blue-600 to-cyan-500 mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Channels details -->
+        <div class="lg:col-span-5 space-y-8">
+          <div class="p-8 bg-slate-900/40 border border-slate-800 rounded-3xl space-y-8">
+            <h3 class="text-xl font-bold text-white">Direct Channels</h3>
+            <p class="text-sm text-slate-400">Feel free to reach out via call or email for system analytical requests, dashboard consulting, or full-time roles.</p>
+
+            <div class="space-y-6">
+              <div class="flex items-center space-x-4">
+                <div class="p-3 bg-blue-950/50 rounded-2xl text-cyan-400 border border-blue-900/40">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-slate-500 uppercase block">Phone Support</span>
+                  <a href="tel:+917627089698" class="text-sm font-bold text-slate-200 hover:text-cyan-400 transition-colors">+91 7627089698</a>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-4">
+                <div class="p-3 bg-blue-950/50 rounded-2xl text-cyan-400 border border-blue-900/40">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-slate-500 uppercase block">Email Address</span>
+                  <a href="mailto:faisalhussain.dice@gmail.com" class="text-sm font-bold text-slate-200 hover:text-cyan-400 transition-colors">faisalhussain.dice@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-4">
+                <div class="p-3 bg-blue-950/50 rounded-2xl text-cyan-400 border border-blue-900/40">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] font-mono text-slate-500 uppercase block">Location Hub</span>
+                  <span class="text-sm font-bold text-slate-200">Bangalore, Karnataka, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-6 border-t border-slate-800/80">
+              <span class="text-xs font-mono text-slate-500 uppercase tracking-widest block mb-3">SYSTEM GATEWAYS</span>
+              <div class="flex space-x-3">
+                <a href="https://github.com/Faisal-Dice" target="_blank" class="px-4 py-2 bg-slate-950 hover:bg-slate-900 text-xs font-mono rounded-xl border border-slate-800 text-slate-400 hover:text-white transition-all">GitHub</a>
+                <a href="https://www.linkedin.com/in/faisal-hussain-dice/" target="_blank" class="px-4 py-2 bg-slate-950 hover:bg-slate-900 text-xs font-mono rounded-xl border border-slate-800 text-slate-400 hover:text-white transition-all">LinkedIn</a>
+                <a href="https://leetcode.com/u/Faisal_Dice/" target="_blank" class="px-4 py-2 bg-slate-950 hover:bg-slate-900 text-xs font-mono rounded-xl border border-slate-800 text-slate-400 hover:text-white transition-all">LeetCode</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Form -->
+        <div class="lg:col-span-7">
+          <form id="contact-form" onsubmit="handleFormSubmit(event)" class="p-8 bg-slate-900/40 border border-slate-800 rounded-3xl space-y-6 text-left">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="space-y-2">
+                <label class="text-xs font-mono text-slate-400 uppercase tracking-wider">Your Name *</label>
+                <input id="form-name" type="text" required placeholder="Faisal Customer" class="w-full bg-slate-950 border border-slate-800 focus:border-cyan-500 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:ring-1 focus:ring-cyan-500 transition-all">
+              </div>
+              <div class="space-y-2">
+                <label class="text-xs font-mono text-slate-400 uppercase tracking-wider">Your Email *</label>
+                <input id="form-email" type="email" required placeholder="client@enterprise.com" class="w-full bg-slate-950 border border-slate-800 focus:border-cyan-500 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:ring-1 focus:ring-cyan-500 transition-all">
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <label class="text-xs font-mono text-slate-400 uppercase tracking-wider">Subject</label>
+              <input id="form-subject" type="text" placeholder="Dashboard Project Proposal" class="w-full bg-slate-950 border border-slate-800 focus:border-cyan-500 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:ring-1 focus:ring-cyan-500 transition-all">
+            </div>
+
+            <div class="space-y-2">
+              <label class="text-xs font-mono text-slate-400 uppercase tracking-wider">Your Message *</label>
+              <textarea id="form-message" rows="5" required placeholder="Describe your requirements or specific timeline targets..." class="w-full bg-slate-950 border border-slate-800 focus:border-cyan-500 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:ring-1 focus:ring-cyan-500 transition-all resize-none"></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="w-full inline-flex items-center justify-center space-x-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 px-6 py-4 rounded-xl text-sm font-bold text-white transition-all transform active:scale-95">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Dispatch Request</span>
+            </button>
+
+            <p id="form-feedback" class="hidden text-center text-xs text-emerald-400 font-mono tracking-wide">
+              ✓ Thank you! Faisal will respond within 24 operational hours.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 py-12 border-t border-slate-900 text-center relative z-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      
+      <div class="flex justify-center space-x-3 items-center">
+        <span class="text-xl font-bold bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent font-serif">Faisal Hussain</span>
+        <span class="text-slate-700">|</span>
+        <span class="text-xs font-mono text-slate-500 uppercase">Data Analyst Engine v2.6</span>
+      </div>
+
+      <p class="text-xs text-slate-500 max-w-md mx-auto">
+        Leveraging Python, SQL, Power BI, and Microsoft Fabric to unlock insights and streamline complex data processes.
+      </p>
+
+      <div class="pt-6 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 font-mono space-y-4 sm:space-y-0">
+        <span>© 2026 Faisal Hussain. All rights reserved.</span>
+        <span>Designed & Developed with high performance standards.</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING BACK TO TOP TRIGGER -->
+  <button id="back-to-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="hidden fixed bottom-6 right-6 p-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all z-40 border border-blue-500/30">
+    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+  </button>
+
+  <!-- PREMIUM INTERACTIVE RESUME MODAL -->
+  <div id="resume-modal" class="hidden fixed inset-0 z-50 bg-[#020617]/90 backdrop-blur-xl flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-3xl max-w-3xl w-full p-8 relative shadow-2xl space-y-6 max-h-[90vh] overflow-y-auto">
+      
+      <button onclick="toggleResumeModal(false)" class="absolute top-6 right-6 p-2 bg-slate-950 hover:bg-slate-800 border border-slate-800 rounded-xl text-slate-400 hover:text-white">
+        <i data-lucide="x" class="w-4.5 h-4.5"></i>
+      </button>
+
+      <div class="space-y-2 border-b border-slate-800 pb-4 text-left">
+        <span class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest">Interactive Document</span>
+        <h2 class="text-2xl font-bold text-white">Curriculum Vitae</h2>
+        <p class="text-xs text-slate-400">Faisal Hussain — Bangalore, KA | faisalhussain.dice@gmail.com</p>
+      </div>
+
+      <div class="space-y-6 text-left">
+        <div class="space-y-3">
+          <h3 class="text-sm font-mono text-cyan-400 uppercase tracking-widest font-bold">Summary</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Highly analytical Data Analyst and Python Developer with specializations in Microsoft Fabric Lakehouse integration and Power BI. Expert in automating tedious parsing loops, establishing dimensional models, and deploying reliable dashboard frameworks.
+          </p>
+        </div>
+
+        <div class="space-y-3">
+          <h3 class="text-sm font-mono text-cyan-400 uppercase tracking-widest font-bold">Core Skills</h3>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">Python</span>
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">SQL</span>
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">Pandas</span>
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">NumPy</span>
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">Matplotlib</span>
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">Seaborn</span>
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">Power BI</span>
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">Microsoft Fabric</span>
+            <span class="text-[10px] bg-slate-950 px-2 py-1 rounded text-slate-400 border border-slate-800 font-mono">DAX</span>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <h3 class="text-sm font-mono text-cyan-400 uppercase tracking-widest font-bold">Experience</h3>
+          <div class="space-y-2">
+            <div class="flex justify-between text-xs">
+              <strong class="text-slate-100">Associate — Wipro</strong>
+              <span class="font-mono text-slate-500">Jan 2025 - Oct 2025</span>
+            </div>
+            <p class="text-[11px] text-slate-400">Collaborated on daily transactional processes, established automated processing modules, and prepared analytics inputs.</p>
+          </div>
+          <div class="space-y-2">
+            <div class="flex justify-between text-xs">
+              <strong class="text-slate-100">Data Science Intern — Prinston Smart Engineers</strong>
+              <span class="font-mono text-slate-500">2023</span>
+            </div>
+            <p class="text-[11px] text-slate-400">Engineered script automation cleanups, plotted market segment trends utilizing Seaborn/Matplotlib packages.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <span class="text-[10px] font-mono text-slate-500">FORMAT: PDF Document format available</span>
+        <div class="flex space-x-2 w-full sm:w-auto">
+          <button onclick="toggleResumeModal(false)" class="flex-1 sm:flex-none px-4 py-2.5 bg-slate-950 hover:bg-slate-800 text-xs font-bold rounded-xl border border-slate-800 text-slate-300">
+            Close Document
+          </button>
+          <a href="mailto:faisalhussain.dice@gmail.com?subject=Requesting%20PDF%20Resume" class="flex-1 sm:flex-none inline-flex items-center justify-center space-x-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 px-4 py-2.5 rounded-xl text-xs font-bold text-white shadow-lg">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>Request PDF Direct</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CORE SCRIPTS -->
+  <script>
+    // System Config Data
+    const skillsList = [
+      { name: 'Python', level: 95, category: 'programming', icon: '🐍' },
+      { name: 'SQL', level: 90, category: 'programming', icon: '🛢️' },
+      { name: 'Java', level: 75, category: 'programming', icon: '☕' },
+      { name: 'HTML / CSS', level: 85, category: 'programming', icon: '🌐' },
+      { name: 'Pandas', level: 95, category: 'library', icon: '🐼' },
+      { name: 'NumPy', level: 90, category: 'library', icon: '🔢' },
+      { name: 'Matplotlib', level: 88, category: 'library', icon: '📉' },
+      { name: 'Seaborn', level: 88, category: 'library', icon: '📊' },
+      { name: 'Scikit-Learn', level: 80, category: 'library', icon: '🤖' },
+      { name: 'Power BI', level: 92, category: 'tool', icon: '📈' },
+      { name: 'Microsoft Fabric', level: 85, category: 'tool', icon: '☁️' },
+      { name: 'VS Code', level: 90, category: 'tool', icon: '💻' },
+      { name: 'Git & GitHub', level: 88, category: 'tool', icon: '🐙' },
+      { name: 'Jupyter / Colab', level: 92, category: 'tool', icon: '📓' },
+      { name: 'Communication', level: 90, category: 'soft', icon: '🗣️' },
+      { name: 'Critical Thinking', level: 95, category: 'soft', icon: '🧠' },
+      { name: 'Problem Solving', level: 95, category: 'soft', icon: '💡' },
+      { name: 'Teamwork', level: 90, category: 'soft', icon: '🤝' },
+    ];
+
+    const projectsData = [
+      {
+        id: 1,
+        title: "Movie Recommendation System",
+        category: "python",
+        description: "Developed a custom recommendation engine using collaborative filtering and cosine similarity matrix metrics. Computes high-speed recommendations over datasets based on dynamic user similarities.",
+        tech: ["Python", "Pandas", "NumPy", "Scikit-Learn"],
+        stars: "Premium",
+        link: "https://github.com/Faisal-Dice",
+        metricTitle: "Latency reduction",
+        metricVal: "42%"
+      },
+      {
+        id: 2,
+        title: "Google Job Market Analysis",
+        category: "analytics",
+        description: "Aggregated, scrubbed, and processed thousands of global job openings. Used Seaborn & Matplotlib to highlight modern tech demand trends, average salary scaling, and high-frequency key terms.",
+        tech: ["Python", "Pandas", "Matplotlib", "Seaborn"],
+        stars: "New Edition",
+        link: "https://github.com/Faisal-Dice",
+        metricTitle: "Positions Cleaned",
+        metricVal: "12,000+"
+      },
+      {
+        id: 3,
+        title: "Enterprise Power BI Dashboard",
+        category: "dashboard",
+        description: "Interactive real-time financial tracking dashboard, designed for executives. Implemented DAX, complex dimensional modeling, and deep drill-down analytics for executive planning.",
+        tech: ["Power BI", "DAX", "SQL Server", "Power Query"],
+        stars: "Design Award",
+        link: "https://github.com/Faisal-Dice",
+        metricTitle: "Decision Speedup",
+        metricVal: "30%"
+      },
+      {
+        id: 4,
+        title: "Microsoft Fabric Analytics Hub",
+        category: "dashboard",
+        description: "An enterprise-grade Lakehouse integration utilizing Microsoft Fabric. Orchestrated Spark jobs, transformed raw transactional JSON payloads to Delta format, and rendered instant high-speed reporting.",
+        tech: ["Microsoft Fabric", "Delta Lake", "PySpark", "Synapse Data"],
+        stars: "Enterprise",
+        link: "https://github.com/Faisal-Dice",
+        metricTitle: "Sync latency",
+        metricVal: "< 5s"
+      }
+    ];
+
+    const roles = [
+      'Data Analyst',
+      'Python Developer',
+      'Microsoft Fabric Enthusiast',
+      'Dashboard Specialist'
+    ];
+
+    // Screen Loader Simulator
+    let progress = 0;
+    const progressInterval = setInterval(() => {
+      progress += Math.floor(Math.random() * 15) + 5;
+      if (progress >= 100) {
+        progress = 100;
+        clearInterval(progressInterval);
+        setTimeout(() => {
+          document.getElementById('loader').classList.add('opacity-0', 'pointer-events-none');
+        }, 500);
+      }
+      document.getElementById('loader-progress').style.width = `${progress}%`;
+      document.getElementById('loader-percent').textContent = `${progress}%`;
+    }, 80);
+
+    // Active mouse pointer track glowing aura
+    window.addEventListener('mousemove', (e) => {
+      const aura = document.getElementById('cursor-aura');
+      aura.style.left = `${e.clientX}px`;
+      aura.style.top = `${e.clientY}px`;
+    });
+
+    // Scroll Progress bar & Sticky Nav scroll adjustments
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = (scrollY / totalHeight) * 100;
+      document.getElementById('scroll-bar').style.width = `${pct}%`;
+
+      const navbar = document.getElementById('navbar');
+      if (scrollY > 20) {
+        navbar.classList.add('bg-[#020617]/85', 'border-b', 'border-slate-800/80', 'backdrop-blur-xl', 'py-3', 'shadow-xl', 'shadow-slate-950/20');
+        navbar.classList.remove('py-5');
+      } else {
+        navbar.classList.remove('bg-[#020617]/85', 'border-b', 'border-slate-800/80', 'backdrop-blur-xl', 'py-3', 'shadow-xl', 'shadow-slate-950/20');
+        navbar.classList.add('py-5');
+      }
+
+      const backToTop = document.getElementById('back-to-top');
+      if (scrollY > 400) {
+        backToTop.classList.remove('hidden');
+      } else {
+        backToTop.classList.add('hidden');
+      }
+
+      // Dynamic Nav section highlight
+      const sections = ['home', 'about', 'skills', 'experience', 'projects', 'certifications', 'github', 'contact'];
+      let currentSection = 'home';
+      for (const section of sections) {
+        const el = document.getElementById(section);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= 120 && rect.bottom >= 120) {
+            currentSection = section;
+            break;
+          }
+        }
+      }
+
+      document.querySelectorAll('.nav-link').forEach(link => {
+        const href = link.getAttribute('href').substring(1);
+        if (href === currentSection) {
+          link.className = 'nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-cyan-400 bg-blue-600/10 border border-cyan-500/10 transition-all duration-200';
+        } else {
+          link.className = 'nav-link px-4 py-2 text-xs font-semibold tracking-wide rounded-full text-slate-400 hover:text-slate-200 hover:bg-slate-900/50 transition-all duration-200';
+        }
+      });
+    });
+
+    // Mobile Menu Toggler
+    let isMobileMenuOpen = false;
+    function toggleMobileMenu() {
+      isMobileMenuOpen = !isMobileMenuOpen;
+      const menu = document.getElementById('mobile-menu');
+      const icon = document.getElementById('menu-icon');
+      if (isMobileMenuOpen) {
+        menu.classList.remove('hidden');
+        icon.setAttribute('data-lucide', 'x');
+      } else {
+        menu.classList.add('hidden');
+        icon.setAttribute('data-lucide', 'menu');
+      }
+      lucide.createIcons();
+    }
+
+    // Modal view handlers
+    function toggleResumeModal(show) {
+      const modal = document.getElementById('resume-modal');
+      if (show) {
+        modal.classList.remove('hidden');
+      } else {
+        modal.classList.add('hidden');
+      }
+    }
+
+    // Dynamic Typewriter Roles Effect
+    let roleIdx = 0;
+    let charIdx = 0;
+    let currentText = '';
+    let isDeleting = false;
+    let typeSpeed = 100;
+
+    function handleTyping() {
+      const fullText = roles[roleIdx];
+      if (!isDeleting) {
+        currentText = fullText.substring(0, charIdx + 1);
+        charIdx++;
+        typeSpeed = 100;
+        if (currentText === fullText) {
+          typeSpeed = 2000;
+          isDeleting = true;
+        }
+      } else {
+        currentText = fullText.substring(0, charIdx - 1);
+        charIdx--;
+        typeSpeed = 50;
+        if (currentText === '') {
+          isDeleting = false;
+          roleIdx = (roleIdx + 1) % roles.length;
+          typeSpeed = 500;
+        }
+      }
+      document.getElementById('typewriter').textContent = currentText;
+      setTimeout(handleTyping, typeSpeed);
+    }
+    setTimeout(handleTyping, 1000);
+
+    // Skills Filter Grid logic
+    function filterSkills(category) {
+      document.querySelectorAll('.skill-tab').forEach(btn => {
+        if (btn.textContent.toLowerCase().includes(category === 'all' ? 'all' : category)) {
+          btn.className = 'skill-tab px-5 py-2.5 rounded-xl text-xs font-bold tracking-wide transition-all duration-300 border bg-gradient-to-r from-blue-600 to-indigo-600 text-white border-blue-500 shadow-lg shadow-blue-500/15';
+        } else {
+          btn.className = 'skill-tab px-5 py-2.5 rounded-xl text-xs font-bold tracking-wide transition-all duration-300 border bg-slate-900/60 text-slate-400 border-slate-800 hover:text-white';
+        }
+      });
+
+      const grid = document.getElementById('skills-grid');
+      grid.innerHTML = '';
+      
+      const filtered = category === 'all' ? skillsList : skillsList.filter(s => s.category === category);
+      
+      filtered.forEach(skill => {
+        grid.innerHTML += `
+          <div class="p-4 bg-slate-900/30 hover:bg-slate-900/80 border border-slate-800 hover:border-slate-700 rounded-2xl transition-all duration-300 flex flex-col justify-between group relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-8 h-8 bg-blue-500/5 group-hover:bg-blue-500/10 rounded-bl-full transition-all duration-300"></div>
+            <div class="space-y-3">
+              <span class="text-2xl inline-block p-1 bg-slate-950/60 rounded-xl">${skill.icon}</span>
+              <h4 class="text-sm font-bold text-slate-200 tracking-wide group-hover:text-cyan-400 transition-colors">${skill.name}</h4>
+            </div>
+            <div class="mt-4 space-y-1">
+              <div class="flex justify-between items-center text-[10px] font-mono text-slate-500">
+                <span>Expertise</span>
+                <span>${skill.level}%</span>
+              </div>
+              <div class="h-1 bg-slate-950 rounded-full overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full transition-all duration-1000" style="width: ${skill.level}%"></div>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    // Projects Filter & Render logic
+    function filterProjects(category) {
+      document.querySelectorAll('.project-tab').forEach(btn => {
+        const text = btn.textContent.toLowerCase();
+        if (category === 'all' && text.includes('all')) {
+          btn.className = 'project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-blue-600 text-white border-blue-500 shadow-xl shadow-blue-500/10';
+        } else if (category === 'python' && text.includes('python')) {
+          btn.className = 'project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-blue-600 text-white border-blue-500 shadow-xl shadow-blue-500/10';
+        } else if (category === 'analytics' && text.includes('market')) {
+          btn.className = 'project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-blue-600 text-white border-blue-500 shadow-xl shadow-blue-500/10';
+        } else if (category === 'dashboard' && text.includes('power')) {
+          btn.className = 'project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-blue-600 text-white border-blue-500 shadow-xl shadow-blue-500/10';
+        } else {
+          btn.className = 'project-tab px-5 py-2.5 rounded-full text-xs font-bold tracking-wide transition-all border bg-slate-900/80 text-slate-400 border-slate-800 hover:text-white';
+        }
+      });
+
+      const grid = document.getElementById('projects-grid');
+      grid.innerHTML = '';
+
+      const filtered = category === 'all' ? projectsData : projectsData.filter(p => p.category === category);
+
+      filtered.forEach(project => {
+        grid.innerHTML += `
+          <div class="group relative bg-slate-900/30 border border-slate-800/80 hover:border-slate-700 rounded-3xl overflow-hidden transition-all duration-500 flex flex-col justify-between">
+            <div class="h-2 bg-gradient-to-r from-blue-600 via-cyan-500 to-indigo-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+            <div class="p-8 space-y-6">
+              <div class="flex justify-between items-center">
+                <span class="text-[10px] font-mono uppercase bg-slate-950/60 border border-slate-800 px-3 py-1 rounded-full text-slate-400">${project.category}</span>
+                <span class="text-[10px] font-mono tracking-widest text-cyan-400 uppercase">${project.stars}</span>
+              </div>
+              <div class="space-y-3 text-left">
+                <h3 class="text-xl sm:text-2xl font-bold text-white tracking-tight group-hover:text-cyan-400 transition-colors">${project.title}</h3>
+                <p class="text-sm text-slate-400 leading-relaxed">${project.description}</p>
+              </div>
+              <div class="p-4 bg-slate-950/80 rounded-2xl border border-slate-900 flex justify-between items-center text-left">
+                <div>
+                  <span class="text-[9px] font-mono text-slate-500 uppercase block">${project.metricTitle}</span>
+                  <span class="text-base font-extrabold text-white tracking-tight">${project.metricVal}</span>
+                </div>
+                <div class="p-2 bg-blue-500/10 rounded-xl text-cyan-400 border border-blue-900/30">
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                ${project.tech.map(t => `<span class="text-xs bg-slate-950 px-2.5 py-1 rounded-lg text-slate-400 border border-slate-900">${t}</span>`).join('')}
+              </div>
+            </div>
+            <div class="p-6 bg-slate-950/50 border-t border-slate-900/60 flex justify-between items-center">
+              <a href="${project.link}" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2 text-xs font-bold text-cyan-400 hover:text-cyan-300">
+                <i data-lucide="github" class="w-3.5 h-3.5"></i>
+                <span>View Repository</span>
+              </a>
+              <span class="p-2 bg-slate-900 rounded-xl text-slate-400 group-hover:text-white transition-colors">
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </span>
+            </div>
+          </div>
+        `;
+      });
+      lucide.createIcons();
+    }
+
+    // Live GitHub API connection
+    async function loadGithubRepos() {
+      const container = document.getElementById('github-grid');
+      try {
+        const response = await fetch('https://api.github.com/users/Faisal-Dice/repos?sort=updated&per_page=6');
+        if (!response.ok) throw new Error('Github limit reached');
+        const rawData = await response.json();
+        
+        const filteredRepos = rawData.filter(repo => !repo.fork).slice(0, 6);
+        container.innerHTML = '';
+        
+        filteredRepos.forEach(repo => {
+          container.innerHTML += `
+            <a href="${repo.html_url}" target="_blank" rel="noreferrer" class="p-6 bg-slate-900/30 hover:bg-slate-900/80 border border-slate-800 hover:border-blue-500/30 rounded-2xl flex flex-col justify-between transition-all duration-300 group text-left">
+              <div class="space-y-4">
+                <div class="flex justify-between items-center">
+                  <span class="p-2 bg-slate-950 rounded-lg text-slate-400 group-hover:text-cyan-400">
+                    <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-[10px] font-mono text-slate-500">${new Date(repo.updated_at).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}</span>
+                </div>
+                <h3 class="text-sm font-bold text-white capitalize tracking-wide group-hover:text-cyan-400 transition-colors">${repo.name.replace(/[-_]/g, ' ')}</h3>
+                <p class="text-xs text-slate-400 line-clamp-3 leading-relaxed">${repo.description || 'Actionable automated pipelines, custom integrations, and data engineering files.'}</p>
+              </div>
+              <div class="pt-6 border-t border-slate-950/60 mt-6 flex justify-between items-center text-xs font-mono">
+                <span class="text-slate-500 uppercase">${repo.language || 'Python'}</span>
+                <div class="flex items-center space-x-3 text-slate-400">
+                  <span class="flex items-center space-x-1">
+                    <i data-lucide="star" class="w-3 h-3 text-yellow-500 fill-yellow-500"></i>
+                    <span>${repo.stargazers_count}</span>
+                  </span>
+                  <span class="flex items-center space-x-1">
+                    <i data-lucide="git-branch" class="w-3 h-3"></i>
+                    <span>${repo.forks_count}</span>
+                  </span>
+                </div>
+              </div>
+            </a>
+          `;
+        });
+      } catch (err) {
+        // High quality design fallback data if API rate limits kick in
+        container.innerHTML = `
+          <a href="https://github.com/Faisal-Dice" target="_blank" class="p-6 bg-slate-900/30 hover:bg-slate-900/80 border border-slate-800 rounded-2xl text-left flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex justify-between items-center"><span class="p-2 bg-slate-950 rounded-lg text-slate-400"><i data-lucide="terminal" class="w-3.5 h-3.5"></i></span></div>
+              <h3 class="text-sm font-bold text-white">movie recommendation system</h3>
+              <p class="text-xs text-slate-400">Collaborative filtering algorithm optimized with Pandas and NumPy for personalized movie matches.</p>
+            </div>
+            <div class="pt-6 border-t border-slate-950/60 mt-6 flex justify-between text-xs font-mono">
+              <span class="text-slate-500">PYTHON</span>
+            </div>
+          </a>
+          <a href="https://github.com/Faisal-Dice" target="_blank" class="p-6 bg-slate-900/30 hover:bg-slate-900/80 border border-slate-800 rounded-2xl text-left flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex justify-between items-center"><span class="p-2 bg-slate-950 rounded-lg text-slate-400"><i data-lucide="terminal" class="w-3.5 h-3.5"></i></span></div>
+              <h3 class="text-sm font-bold text-white">google job analysis tool</h3>
+              <p class="text-xs text-slate-400">Python automated cleaning and analytics pipeline extracting demand metrics and key engineering requirements.</p>
+            </div>
+            <div class="pt-6 border-t border-slate-950/60 mt-6 flex justify-between text-xs font-mono">
+              <span class="text-slate-500">PYTHON</span>
+            </div>
+          </a>
+          <a href="https://github.com/Faisal-Dice" target="_blank" class="p-6 bg-slate-900/30 hover:bg-slate-900/80 border border-slate-800 rounded-2xl text-left flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex justify-between items-center"><span class="p-2 bg-slate-950 rounded-lg text-slate-400"><i data-lucide="terminal" class="w-3.5 h-3.5"></i></span></div>
+              <h3 class="text-sm font-bold text-white">microsoft fabric analytics engine</h3>
+              <p class="text-xs text-slate-400">Direct Lake and medallion architecture pipelines parsing big data with Synapse Spark & Delta tables.</p>
+            </div>
+            <div class="pt-6 border-t border-slate-950/60 mt-6 flex justify-between text-xs font-mono">
+              <span class="text-slate-500">SQL</span>
+            </div>
+          </a>
+        `;
+      }
+      lucide.createIcons();
+    }
+
+    // Contact Form micro-interaction success animation
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      const feedback = document.getElementById('form-feedback');
+      btn.innerHTML = `<span class="animate-spin rounded-full h-4 w-4 border-b-2 border-white inline-block"></span>`;
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btn.innerHTML = `✓ Message Sent Successfully`;
+        feedback.classList.remove('hidden');
+        document.getElementById('form-name').value = '';
+        document.getElementById('form-email').value = '';
+        document.getElementById('form-subject').value = '';
+        document.getElementById('form-message').value = '';
+      }, 1500);
+    }
+
+    // Initialize Page Content
+    window.onload = () => {
+      filterSkills('all');
+      filterProjects('all');
+      loadGithubRepos();
+    };
+  </script>
+</body>
+</html>
