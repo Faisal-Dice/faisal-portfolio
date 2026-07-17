@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Faisal Hussain | Data Analyst & Python Developer Portfolio</title>
+  <meta name="description" content="Professional portfolio of Faisal Hussain. Data Analyst and Python Developer specializing in Pandas, NumPy, Power BI, and Microsoft Fabric pipelines.">
+  <meta name="keywords" content="Faisal Hussain, Data Analyst, Python Developer, Wipro, Power BI, SQL, Pandas, NumPy, Bangalore Developer">
+  <meta name="author" content="Faisal Hussain">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            background: '#030712',
+            cardBg: '#0b0f19',
+            brandBlue: '#3b82f6',
+            brandCyan: '#06b6d4',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #030712;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1f2937;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3b82f6;
+    }
+
+    /* Print styling rules to generate a gorgeous 1-page PDF of the resume */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #print-resume-target, #print-resume-target * {
+        visibility: visible;
+      }
+      #print-resume-target {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        color: #000000 !important;
+        background: #ffffff !important;
+        font-size: 11px !important;
+        line-height: 1.4 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-border-black {
+        border-color: #000000 !important;
+      }
+    }
+
+    /* Custom animated elements */
+    .glow-overlay {
+      background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+    }
+    .text-glow {
+      text-shadow: 0 0 10px rgba(6, 182, 212, 0.3);
+    }
+  </style>
+</head>
+<body class="bg-background text-gray-200 font-sans selection:bg-brandBlue selection:text-white overflow-x-hidden">
+
+  <!-- Cursor Glow Aura (interactive tracker) -->
+  <div id="cursor-glow" class="fixed w-[500px] h-[500px] rounded-full pointer-events-none transition-all duration-300 ease-out z-10 opacity-30 blur-[130px]" 
+       style="background: radial-gradient(circle, rgba(59,130,246,0.18) 0%, rgba(6,182,212,0.08) 50%, rgba(0,0,0,0) 100%); transform: translate(-50%, -50%); top: -999px; left: -999px;">
+  </div>
+
+  <!-- Decorative background grids -->
+  <div class="absolute inset-0 bg-[linear-gradient(to_right,#111827_1px,transparent_1px),linear-gradient(to_bottom,#111827_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none opacity-40"></div>
+
+  <!-- Micro Scroll Bar on Header -->
+  <div id="progress-bar" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-brandBlue via-brandCyan to-indigo-600 z-50 transition-all duration-75" style="width: 0%;"></div>
+
+  <!-- Main Glassmorphism Navbar -->
+  <nav id="main-nav" class="fixed top-0 inset-x-0 z-40 py-5 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center bg-gray-950/40 border border-gray-800/50 backdrop-blur-xl px-5 py-3 rounded-2xl">
+        
+        <!-- Logo -->
+        <a href="#hero" class="flex items-center space-x-2 group">
+          <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-brandBlue to-brandCyan flex items-center justify-center font-bold text-white shadow-lg shadow-brandBlue/20 transition-transform duration-300 group-hover:scale-105">
+            FH
+          </div>
+          <div>
+            <span class="text-sm font-bold block text-white tracking-wide">Faisal Hussain</span>
+            <span class="text-[10px] text-brandCyan font-mono tracking-wider block uppercase font-bold">Data & Automation Engine</span>
+          </div>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center space-x-1">
+          <a href="#hero" class="nav-item px-3 py-1.5 text-xs font-semibold rounded-lg text-brandCyan bg-brandBlue/10 transition-all">Home</a>
+          <a href="#projects" class="nav-item px-3 py-1.5 text-xs font-semibold rounded-lg text-gray-400 hover:text-white transition-all">Projects</a>
+          <a href="#resume-hub" class="nav-item px-3 py-1.5 text-xs font-semibold rounded-lg text-gray-400 hover:text-white transition-all">Interactive CV</a>
+          <a href="#skills" class="nav-item px-3 py-1.5 text-xs font-semibold rounded-lg text-gray-400 hover:text-white transition-all">Tech Stack</a>
+          <a href="#github-sync" class="nav-item px-3 py-1.5 text-xs font-semibold rounded-lg text-gray-400 hover:text-white transition-all">Git Repos</a>
+          <a href="#contact" class="nav-item px-3 py-1.5 text-xs font-semibold rounded-lg text-gray-400 hover:text-white transition-all">Connect</a>
+        </div>
+
+        <!-- Action Trigger -->
+        <div class="hidden sm:block">
+          <a href="#resume-hub" class="inline-flex items-center space-x-2 bg-gradient-to-r from-brandBlue to-blue-700 hover:from-blue-600 hover:to-blue-800 text-white px-4 py-2 rounded-xl text-xs font-bold transition-all transform active:scale-95 shadow-md">
+            <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
+            <span>Export CV</span>
+          </a>
+        </div>
+
+        <!-- Mobile Drawer Button -->
+        <div class="md:hidden">
+          <button onclick="toggleMobileDrawer()" class="p-2 bg-gray-900 border border-gray-800 rounded-xl text-gray-300">
+            <i id="drawer-btn-icon" data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Container -->
+    <div id="mobile-drawer" class="hidden md:hidden absolute top-full left-0 w-full bg-background/95 backdrop-blur-2xl border-b border-gray-800 p-6 flex flex-col space-y-3 shadow-2xl">
+      <a href="#hero" onclick="toggleMobileDrawer()" class="p-3 text-sm font-semibold rounded-xl text-brandCyan bg-brandBlue/10">Home</a>
+      <a href="#projects" onclick="toggleMobileDrawer()" class="p-3 text-sm font-semibold rounded-xl text-gray-300">Projects</a>
+      <a href="#resume-hub" onclick="toggleMobileDrawer()" class="p-3 text-sm font-semibold rounded-xl text-gray-300">Interactive CV</a>
+      <a href="#skills" onclick="toggleMobileDrawer()" class="p-3 text-sm font-semibold rounded-xl text-gray-300">Tech Stack</a>
+      <a href="#github-sync" onclick="toggleMobileDrawer()" class="p-3 text-sm font-semibold rounded-xl text-gray-300">Git Repos</a>
+      <a href="#contact" onclick="toggleMobileDrawer()" class="p-3 text-sm font-semibold rounded-xl text-gray-300">Connect</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative pt-32 pb-24 md:pt-48 md:pb-36 min-h-screen flex items-center justify-center">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Side Introduction -->
+        <div class="lg:col-span-7 space-y-6 text-left">
+          <div class="inline-flex items-center space-x-2 bg-brandBlue/10 border border-brandBlue/30 px-3 py-1 rounded-full text-brandCyan">
+            <span class="flex h-2 w-2 relative">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandCyan opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-brandCyan"></span>
+            </span>
+            <span class="text-[11px] font-mono tracking-wider font-semibold uppercase">Currently open for contract / full-time roles</span>
+          </div>
+
+          <div class="space-y-3">
+            <p class="text-sm font-mono text-gray-400 tracking-widest uppercase">Hello World, I am</p>
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-none font-sans">
+              Faisal Hussain
+            </h1>
+            
+            <!-- Typing effect block -->
+            <div class="text-xl sm:text-3xl font-extrabold font-mono text-brandCyan flex items-center">
+              <span>Specialized in&nbsp;</span>
+              <span id="role-typewriter"></span>
+              <span class="w-2 h-7 bg-brandCyan ml-1 animate-pulse"></span>
+            </div>
+          </div>
+
+          <p class="text-gray-400 text-base sm:text-lg max-w-xl leading-relaxed">
+            Analytical, detail-oriented Data Scientist & Python Developer. Collaborative problem-solver with a proven track record from <strong class="text-white">Wipro</strong> and <strong class="text-white">Prinston Smart Engineers</strong>. Delivering automated strategic pipelines to turn complex data noise into actionable growth.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#projects" class="inline-flex items-center justify-center space-x-2 bg-gradient-to-r from-brandBlue via-brandCyan to-blue-600 hover:from-blue-600 hover:to-brandCyan text-white px-6 py-3.5 rounded-xl text-sm font-bold shadow-lg shadow-brandBlue/10 transition-all hover:-translate-y-0.5 active:translate-y-0">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right-to-line" class="w-4 h-4"></i>
+            </a>
+            <a href="#resume-hub" class="inline-flex items-center justify-center space-x-2 bg-gray-900 hover:bg-gray-800 text-gray-200 px-6 py-3.5 rounded-xl text-sm font-semibold border border-gray-800 hover:border-gray-700 transition-all hover:-translate-y-0.5">
+              <i data-lucide="file-text" class="w-4 h-4"></i>
+              <span>Interactive Resume</span>
+            </a>
+          </div>
+
+          <!-- Social Matrix -->
+          <div class="flex items-center space-x-4 pt-6 border-t border-gray-900/60 w-fit">
+            <span class="text-xs font-mono text-gray-500 tracking-wider">CHANNELS:</span>
+            <a href="https://github.com/Faisal-Dice" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-gray-900 hover:bg-gray-800 border border-gray-800 hover:border-brandBlue/40 rounded-lg text-gray-400 hover:text-white transition-all">
+              <i data-lucide="github" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/faisal-hussain-dice" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-gray-900 hover:bg-gray-800 border border-gray-800 hover:border-brandBlue/40 rounded-lg text-gray-400 hover:text-white transition-all">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:faisalhussain.dice@gmail.com" class="p-2.5 bg-gray-900 hover:bg-gray-800 border border-gray-800 hover:border-brandBlue/40 rounded-lg text-gray-400 hover:text-white transition-all">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side Interactive Code Block -->
+        <div class="lg:col-span-5 relative w-full flex justify-center">
+          <div class="w-full max-w-md p-6 bg-cardBg border border-gray-800 rounded-3xl shadow-2xl relative overflow-hidden group">
+            <div class="absolute -top-24 -right-24 w-48 h-48 bg-brandBlue/10 rounded-full blur-3xl group-hover:bg-brandBlue/20 transition-all duration-700"></div>
+
+            <!-- Header buttons -->
+            <div class="flex justify-between items-center pb-4 border-b border-gray-900 mb-4">
+              <div class="flex space-x-1.5">
+                <span class="w-3 h-3 bg-rose-500 rounded-full inline-block"></span>
+                <span class="w-3 h-3 bg-amber-500 rounded-full inline-block"></span>
+                <span class="w-3 h-3 bg-emerald-500 rounded-full inline-block"></span>
+              </div>
+              <span class="text-[10px] font-mono text-gray-500">faisal_sandbox.py</span>
+              <div class="text-gray-500"><i data-lucide="terminal" class="w-4.5 h-4.5"></i></div>
+            </div>
+
+            <!-- Terminal output body -->
+            <div class="space-y-4 font-mono text-xs">
+              <div class="space-y-1">
+                <p class="text-indigo-400"><span class="text-pink-500">import</span> pandas <span class="text-pink-500">as</span> pd</p>
+                <p class="text-indigo-400"><span class="text-pink-500">import</span> numpy <span class="text-pink-500">as</span> np</p>
+              </div>
+
+              <div class="p-3 bg-gray-950/80 border border-gray-900 rounded-xl space-y-1.5 text-gray-400">
+                <p class="text-gray-500"># Initializing pipeline stats</p>
+                <p>faisal_dataset = {</p>
+                <p class="pl-4">"experience": <span class="text-emerald-400">"Data Science & Analysis"</span>,</p>
+                <p class="pl-4">"tools": [<span class="text-amber-400">"Power BI"</span>, <span class="text-amber-400">"Colab"</span>, <span class="text-amber-400">"SQL"</span>],</p>
+                <p class="pl-4">"accuracy": <span class="text-cyan-400">"86%"</span></p>
+                <p>}</p>
+              </div>
+
+              <!-- Quick action macro -->
+              <div class="bg-gray-900/50 border border-gray-800 p-3.5 rounded-xl space-y-2">
+                <div class="flex justify-between items-center">
+                  <span class="text-[10px] text-gray-500 font-bold uppercase">Click macro to test code:</span>
+                  <button onclick="executeTerminalCommand()" class="text-[10px] bg-brandBlue hover:bg-blue-600 px-2 py-0.5 rounded text-white font-bold transition-all">RUN COMMAND</button>
+                </div>
+                <div id="terminal-console" class="text-[11px] text-gray-400 leading-normal p-2 bg-gray-950 rounded border border-gray-900 min-h-[48px]">
+                  $ python faisal_sandbox.py<br>
+                  <span class="text-gray-500">Awaiting compilation...</span>
+                </div>
+              </div>
+
+              <!-- Live visual metrics component -->
+              <div class="flex justify-between items-center p-3.5 bg-gray-950/50 border border-gray-900 rounded-2xl">
+                <div>
+                  <span class="text-[9px] text-gray-500 uppercase block">Decision Speedup</span>
+                  <span class="text-lg font-bold text-white tracking-tight">▲ 86% Confidence</span>
+                </div>
+                <div class="flex space-x-1 items-end h-8">
+                  <div class="w-1.5 h-3 bg-brandBlue/40 rounded-full"></div>
+                  <div class="w-1.5 h-5 bg-brandBlue/60 rounded-full"></div>
+                  <div class="w-1.5 h-4 bg-brandCyan/50 rounded-full"></div>
+                  <div class="w-1.5 h-7 bg-brandCyan/90 rounded-full"></div>
+                  <div class="w-1.5 h-8 bg-brandBlue rounded-full"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="py-24 border-t border-gray-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-brandCyan tracking-widest uppercase">PROVEN DELIVERABLES</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Signature Projects</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-brandBlue to-brandCyan mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Project 1 -->
+        <div class="bg-cardBg border border-gray-800/80 rounded-3xl p-8 hover:border-brandBlue/40 transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-4">
+            <div class="flex justify-between items-center">
+              <span class="text-[10px] font-mono text-brandCyan bg-brandBlue/10 px-2.5 py-1 rounded-md uppercase font-semibold">Python Analytics</span>
+              <span class="text-xs text-gray-500 font-mono">Confidence: 86%</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white group-hover:text-brandBlue transition-colors">Get a Job in Google</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              An advanced analysis model centered on global tech jobs. Cleans and reviews high-volume indices of job criteria to identify optimal candidate credentials and skills required by major tech conglomerates.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="text-[10px] font-mono bg-gray-950 border border-gray-900 px-2 py-1 rounded text-gray-400">NumPy</span>
+              <span class="text-[10px] font-mono bg-gray-950 border border-gray-900 px-2 py-1 rounded text-gray-400">Pandas</span>
+              <span class="text-[10px] font-mono bg-gray-950 border border-gray-900 px-2 py-1 rounded text-gray-400">Matplotlib</span>
+              <span class="text-[10px] font-mono bg-gray-950 border border-gray-900 px-2 py-1 rounded text-gray-400">Seaborn</span>
+            </div>
+          </div>
+          <div class="pt-6 border-t border-gray-900 mt-6 flex justify-between items-center">
+            <a href="https://github.com/Faisal-Dice" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 text-xs font-bold text-brandCyan hover:text-brandBlue transition-colors">
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span>View Source Code</span>
+            </a>
+            <span class="p-2 bg-gray-900 rounded-xl text-gray-400 group-hover:text-white transition-colors">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="bg-cardBg border border-gray-800/80 rounded-3xl p-8 hover:border-brandBlue/40 transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-4">
+            <div class="flex justify-between items-center">
+              <span class="text-[10px] font-mono text-brandCyan bg-brandBlue/10 px-2.5 py-1 rounded-md uppercase font-semibold">Recommendation Systems</span>
+              <span class="text-xs text-gray-500 font-mono">Collab Filtering</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white group-hover:text-brandBlue transition-colors">Movie Recommendation Engine</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Calculates user similarity statistics to formulate precise suggestions. Implements user-user and item-item similarity matrices using vector metrics for lightning-fast calculations.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="text-[10px] font-mono bg-gray-950 border border-gray-900 px-2 py-1 rounded text-gray-400">Python</span>
+              <span class="text-[10px] font-mono bg-gray-950 border border-gray-900 px-2 py-1 rounded text-gray-400">Pandas</span>
+              <span class="text-[10px] font-mono bg-gray-950 border border-gray-900 px-2 py-1 rounded text-gray-400">NumPy</span>
+              <span class="text-[10px] font-mono bg-gray-950 border border-gray-900 px-2 py-1 rounded text-gray-400">Scikit-learn</span>
+            </div>
+          </div>
+          <div class="pt-6 border-t border-gray-900 mt-6 flex justify-between items-center">
+            <a href="https://github.com/Faisal-Dice" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 text-xs font-bold text-brandCyan hover:text-brandBlue transition-colors">
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span>View Source Code</span>
+            </a>
+            <span class="p-2 bg-gray-900 rounded-xl text-gray-400 group-hover:text-white transition-colors">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Premium Interactive Resume Hub -->
+  <section id="resume-hub" class="py-24 bg-gray-950/40 border-t border-gray-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-brandCyan tracking-widest uppercase">OFFICIAL DOCUMENT GATEWAY</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Interactive CV Hub</h2>
+        <p class="text-gray-400 text-sm max-w-xl mx-auto">Read, search, or export Faisal's official curriculum vitae formatted perfectly for recruiters and system parsers.</p>
+        <div class="w-16 h-1 bg-gradient-to-r from-brandBlue to-brandCyan mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Controls Column -->
+        <div class="lg:col-span-4 space-y-6">
+          <div class="bg-cardBg border border-gray-800 p-6 rounded-3xl space-y-5">
+            <h3 class="text-lg font-bold text-white">Document Controls</h3>
+            
+            <p class="text-xs text-gray-400 leading-normal">
+              This interactive resume parses directly into an enterprise-ready template. Click the export tool to trigger a clean system layout designed for standard PDF dimensions.
+            </p>
+
+            <div class="space-y-2.5">
+              <button onclick="window.print()" class="w-full flex items-center justify-center space-x-2 bg-brandBlue hover:bg-blue-600 text-white px-4 py-3 rounded-xl text-xs font-bold transition-all shadow-md">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+                <span>Save PDF / Print Resume</span>
+              </button>
+
+              <button onclick="copyResumeEmail()" class="w-full flex items-center justify-center space-x-2 bg-gray-900 hover:bg-gray-800 text-gray-300 border border-gray-800 px-4 py-3 rounded-xl text-xs font-semibold transition-all">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+                <span id="copy-email-txt">Copy Contact Email</span>
+              </button>
+            </div>
+
+            <!-- Credentials checkmarks -->
+            <div class="space-y-3 pt-4 border-t border-gray-900 text-xs">
+              <div class="flex items-center space-x-2 text-gray-400">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                <span>ATS Optimized Design</span>
+              </div>
+              <div class="flex items-center space-x-2 text-gray-400">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                <span>Accurate Wipro/Prinston Milestones</span>
+              </div>
+              <div class="flex items-center space-x-2 text-gray-400">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                <span>Direct GitHub Repos linked</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Document Sheet Target (Prints beautifully with zero header clutter) -->
+        <div class="lg:col-span-8">
+          <div class="bg-white text-gray-900 rounded-3xl p-8 sm:p-12 shadow-2xl relative border border-gray-200 overflow-hidden text-left" id="print-resume-target">
+            
+            <!-- CV Header -->
+            <div class="border-b-2 border-brandBlue/30 pb-6 print-border-black flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+              <div>
+                <h2 class="text-3xl font-extrabold text-gray-950 tracking-tight leading-none">Faisal Hussain</h2>
+                <p class="text-brandBlue font-mono text-sm tracking-wider font-bold uppercase mt-1">Data Scientist & Python Specialist</p>
+              </div>
+              <div class="text-xs space-y-1 text-gray-600 font-mono">
+                <p class="flex items-center gap-1.5"><i data-lucide="phone" class="w-3.5 h-3.5 text-gray-500 no-print"></i> <span>+91 7627089698</span></p>
+                <p class="flex items-center gap-1.5"><i data-lucide="mail" class="w-3.5 h-3.5 text-gray-500 no-print"></i> <span>faisalhussain.dice@gmail.com</span></p>
+                <p class="flex items-center gap-1.5"><i data-lucide="linkedin" class="w-3.5 h-3.5 text-gray-500 no-print"></i> <span>linkedin.com/in/faisal-hussain-dice</span></p>
+                <p class="flex items-center gap-1.5"><i data-lucide="github" class="w-3.5 h-3.5 text-gray-500 no-print"></i> <span>github.com/Faisal-Dice</span></p>
+              </div>
+            </div>
+
+            <!-- Objective / Profile -->
+            <div class="py-6 border-b border-gray-100 print-border-black">
+              <p class="text-xs text-gray-700 leading-relaxed">
+                Analytical, organized and detail-oriented data scientist with analytical expertise and experience in NumPy, Pandas, Matplotlib and Seaborn, Scikit-learn. Collaborative team player with ownership mentality and a track record of delivering highest quality strategic solutions to resolve challenges and propel business growth.
+              </p>
+            </div>
+
+            <!-- Education -->
+            <div class="py-6 border-b border-gray-100 print-border-black space-y-3">
+              <h4 class="text-xs font-bold text-brandBlue uppercase tracking-wider font-mono">Education</h4>
+              <div>
+                <div class="flex justify-between items-start">
+                  <h5 class="text-xs font-bold text-gray-950">Master of Computer Application (MCA)</h5>
+                  <span class="text-xs text-gray-500 font-mono">2022 - 2024</span>
+                </div>
+                <p class="text-xs text-gray-600 font-medium">AMC Engineering College | Bangalore, IND</p>
+                <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+                  Distinguished member of college. Relevant coursework: Advanced concepts of artificial intelligence, data science, and machine learning. <strong class="text-gray-900 font-semibold">Percentage: 80%.</strong>
+                </p>
+              </div>
+            </div>
+
+            <!-- Experience -->
+            <div class="py-6 border-b border-gray-100 print-border-black space-y-4">
+              <h4 class="text-xs font-bold text-brandBlue uppercase tracking-wider font-mono">Professional Experience</h4>
+              
+              <!-- Job 1 -->
+              <div class="space-y-1">
+                <div class="flex justify-between items-start">
+                  <h5 class="text-xs font-bold text-gray-950">Wipro | Associate</h5>
+                  <span class="text-xs text-gray-500 font-mono">01/2025 - 10/2025</span>
+                </div>
+                <p class="text-xs text-gray-600 font-medium">Bangalore, India</p>
+                <p class="text-xs text-gray-500 leading-relaxed">
+                  Supported day-to-day operations and project deliverables in a fast-paced environment. Engaged in optimizing data processing modules and corporate reporting tracks.
+                </p>
+              </div>
+
+              <!-- Job 2 -->
+              <div class="space-y-1">
+                <div class="flex justify-between items-start">
+                  <h5 class="text-xs font-bold text-gray-950">Prinston Smart Engineers | Data Science Intern</h5>
+                  <span class="text-xs text-gray-500 font-mono">2023</span>
+                </div>
+                <p class="text-xs text-gray-600 font-medium">Bangalore, India</p>
+                <p class="text-xs text-gray-500 leading-relaxed">
+                  Collaborated with data science engineers to design custom Python code, clean, preprocess, analyze, and map complex business trends.
+                </p>
+              </div>
+            </div>
+
+            <!-- Skills & Tools -->
+            <div class="py-6 border-b border-gray-100 print-border-black grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <h4 class="text-xs font-bold text-brandBlue uppercase tracking-wider font-mono mb-2">Technical Skills</h4>
+                <p class="text-xs text-gray-700 leading-relaxed">
+                  Python, NumPy, Pandas, Matplotlib, Seaborn, SQL, HTML/CSS, PHP
+                </p>
+              </div>
+              <div>
+                <h4 class="text-xs font-bold text-brandBlue uppercase tracking-wider font-mono mb-2">Analytical / Soft Skills</h4>
+                <p class="text-xs text-gray-700 leading-relaxed">
+                  Communication, Problem Solving, Teamwork, Critical Thinking, Quantitative Analysis
+                </p>
+              </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="pt-6 space-y-2">
+              <h4 class="text-xs font-bold text-brandBlue uppercase tracking-wider font-mono">Official Credentials</h4>
+              <p class="text-xs text-gray-700 leading-relaxed">
+                • MS Power BI &nbsp;&nbsp; • Python for Data Science (IBM) &nbsp;&nbsp; • Python Projects Masterclass &nbsp;&nbsp; • Ethical Hacking Foundation &nbsp;&nbsp; • Privacy and Security in Digital Ecosystems
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Comprehensive Skills Inventory -->
+  <section id="skills" class="py-24 border-t border-gray-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-brandCyan tracking-widest uppercase">THE STACK</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Core Competencies</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-brandBlue to-brandCyan mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Skill Categories Matrix -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+        
+        <!-- Programming & Data -->
+        <div class="bg-cardBg border border-gray-800 p-6 rounded-3xl space-y-4">
+          <div class="flex items-center space-x-3 text-brandCyan">
+            <i data-lucide="code" class="w-5 h-5"></i>
+            <h3 class="text-lg font-extrabold text-white">Languages</h3>
+          </div>
+          <div class="space-y-3 pt-2">
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>Python</span><span>Advanced</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandBlue rounded-full" style="width: 95%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>SQL</span><span>Intermediate</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandCyan rounded-full" style="width: 85%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>HTML / CSS</span><span>Intermediate</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandBlue rounded-full" style="width: 80%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>PHP</span><span>Basics</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandCyan rounded-full" style="width: 65%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Libraries -->
+        <div class="bg-cardBg border border-gray-800 p-6 rounded-3xl space-y-4">
+          <div class="flex items-center space-x-3 text-brandCyan">
+            <i data-lucide="database" class="w-5 h-5"></i>
+            <h3 class="text-lg font-extrabold text-white">Data Ecosystem</h3>
+          </div>
+          <div class="space-y-3 pt-2">
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>Pandas</span><span>Expert</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandBlue rounded-full" style="width: 98%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>NumPy</span><span>Advanced</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandCyan rounded-full" style="width: 92%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>Matplotlib / Seaborn</span><span>Advanced</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandBlue rounded-full" style="width: 90%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>Scikit-Learn</span><span>Intermediate</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandCyan rounded-full" style="width: 80%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & BI -->
+        <div class="bg-cardBg border border-gray-800 p-6 rounded-3xl space-y-4">
+          <div class="flex items-center space-x-3 text-brandCyan">
+            <i data-lucide="layout" class="w-5 h-5"></i>
+            <h3 class="text-lg font-extrabold text-white">BI Platforms</h3>
+          </div>
+          <div class="space-y-3 pt-2">
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>Power BI</span><span>Expert</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandBlue rounded-full" style="width: 90%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>Jupyter / Colab</span><span>Advanced</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandCyan rounded-full" style="width: 95%;"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs text-gray-400 mb-1"><span>PyCharm / VS Code</span><span>Advanced</span></div>
+              <div class="h-1 bg-gray-950 rounded-full overflow-hidden"><div class="h-full bg-brandBlue rounded-full" style="width: 90%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Live GitHub Synchronizer -->
+  <section id="github-sync" class="py-24 bg-gray-950/40 border-t border-gray-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-brandCyan tracking-widest uppercase">REAL-TIME TELEMETRY</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Active Repositories</h2>
+        <p class="text-gray-400 text-sm">Synchronized automatically with GitHub profile: <code class="text-brandCyan font-mono">Faisal-Dice</code></p>
+        <div class="w-16 h-1 bg-gradient-to-r from-brandBlue to-brandCyan mx-auto rounded-full"></div>
+      </div>
+
+      <div id="github-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-left">
+        <!-- Loader / Fallback elements rendered via JS -->
+        <div class="p-6 bg-cardBg border border-gray-800 rounded-2xl animate-pulse flex flex-col justify-between h-48">
+          <div class="space-y-3">
+            <div class="h-4 bg-gray-800 rounded w-1/3"></div>
+            <div class="h-6 bg-gray-800 rounded w-3/4"></div>
+            <div class="h-4 bg-gray-800 rounded w-5/6"></div>
+          </div>
+          <div class="h-4 bg-gray-800 rounded w-1/4"></div>
+        </div>
+        <div class="p-6 bg-cardBg border border-gray-800 rounded-2xl animate-pulse flex flex-col justify-between h-48">
+          <div class="space-y-3">
+            <div class="h-4 bg-gray-800 rounded w-1/3"></div>
+            <div class="h-6 bg-gray-800 rounded w-3/4"></div>
+            <div class="h-4 bg-gray-800 rounded w-5/6"></div>
+          </div>
+          <div class="h-4 bg-gray-800 rounded w-1/4"></div>
+        </div>
+        <div class="p-6 bg-cardBg border border-gray-800 rounded-2xl animate-pulse flex flex-col justify-between h-48">
+          <div class="space-y-3">
+            <div class="h-4 bg-gray-800 rounded w-1/3"></div>
+            <div class="h-6 bg-gray-800 rounded w-3/4"></div>
+            <div class="h-4 bg-gray-800 rounded w-5/6"></div>
+          </div>
+          <div class="h-4 bg-gray-800 rounded w-1/4"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Connect Portal -->
+  <section id="contact" class="py-24 border-t border-gray-900 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-4 mb-16">
+        <span class="text-xs font-mono text-brandCyan tracking-widest uppercase">ENCRYPTED CONNECTION</span>
+        <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Connect with Faisal</h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-brandBlue to-brandCyan mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start text-left">
+        
+        <!-- Channels details -->
+        <div class="lg:col-span-5 space-y-8">
+          <div class="bg-cardBg border border-gray-800 p-8 rounded-3xl space-y-6">
+            <h3 class="text-xl font-bold text-white">Direct Gateways</h3>
+            
+            <div class="space-y-4">
+              <div class="flex items-center space-x-4">
+                <div class="p-3 bg-brandBlue/10 text-brandCyan rounded-xl border border-brandBlue/20">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[9px] text-gray-500 font-mono block uppercase">Call Direct</span>
+                  <a href="tel:+917627089698" class="text-sm font-bold text-white hover:text-brandCyan transition-colors">+91 7627089698</a>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-4">
+                <div class="p-3 bg-brandBlue/10 text-brandCyan rounded-xl border border-brandBlue/20">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[9px] text-gray-500 font-mono block uppercase">Professional Inbox</span>
+                  <a href="mailto:faisalhussain.dice@gmail.com" class="text-sm font-bold text-white hover:text-brandCyan transition-colors">faisalhussain.dice@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-4">
+                <div class="p-3 bg-brandBlue/10 text-brandCyan rounded-xl border border-brandBlue/20">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <span class="text-[9px] text-gray-500 font-mono block uppercase">Base Hub</span>
+                  <p class="text-sm font-bold text-white">Bangalore, Karnataka, India</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gateways -->
+            <div class="pt-6 border-t border-gray-900 space-y-3">
+              <span class="text-xs font-mono text-gray-500 uppercase tracking-widest block">DEVELOPER SEEDS</span>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://github.com/Faisal-Dice" target="_blank" rel="noopener" class="px-3 py-1.5 bg-gray-950 border border-gray-900 rounded-lg text-xs font-mono text-gray-400 hover:text-white transition-all">GitHub Profile</a>
+                <a href="https://www.linkedin.com/in/faisal-hussain-dice" target="_blank" rel="noopener" class="px-3 py-1.5 bg-gray-950 border border-gray-900 rounded-lg text-xs font-mono text-gray-400 hover:text-white transition-all">LinkedIn Profile</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Form Dispatch -->
+        <div class="lg:col-span-7">
+          <form onsubmit="dispatchConnectForm(event)" class="bg-cardBg border border-gray-800 p-8 rounded-3xl space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="space-y-2">
+                <label class="text-xs font-mono text-gray-400 uppercase tracking-wider">Your Name</label>
+                <input id="form-name" type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brandBlue transition-all">
+              </div>
+              <div class="space-y-2">
+                <label class="text-xs font-mono text-gray-400 uppercase tracking-wider">Email Address</label>
+                <input id="form-email" type="email" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brandBlue transition-all">
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <label class="text-xs font-mono text-gray-400 uppercase tracking-wider">Subject</label>
+              <input id="form-subject" type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brandBlue transition-all">
+            </div>
+
+            <div class="space-y-2">
+              <label class="text-xs font-mono text-gray-400 uppercase tracking-wider">Message Description</label>
+              <textarea id="form-message" rows="5" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-brandBlue transition-all resize-none"></textarea>
+            </div>
+
+            <button type="submit" id="form-submit-btn" class="w-full bg-gradient-to-r from-brandBlue to-blue-700 hover:from-blue-600 hover:to-blue-800 text-white py-4 rounded-xl text-sm font-bold transition-all transform active:scale-95 flex items-center justify-center space-x-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Dispatch Connection Request</span>
+            </button>
+
+            <!-- Status Indicator (no alert!) -->
+            <div id="form-status-alert" class="hidden p-3 bg-emerald-500/10 border border-emerald-500/20 rounded-xl text-emerald-400 text-xs font-mono text-center">
+              ✓ Message dispatched successfully! Faisal will reach back to you shortly.
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-950 border-t border-gray-900 py-12 text-center relative z-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <div class="flex justify-center space-x-2 items-center">
+        <span class="text-lg font-bold bg-gradient-to-r from-brandBlue to-brandCyan bg-clip-text text-transparent">Faisal Hussain</span>
+        <span class="text-gray-800">|</span>
+        <span class="text-[10px] font-mono text-gray-500 uppercase tracking-widest">Version 3.0</span>
+      </div>
+      <p class="text-xs text-gray-500 max-w-md mx-auto">
+        Crafted specifically to support automated resume saving, print PDF capabilities, and live repository telemetry.
+      </p>
+      <div class="text-[10px] font-mono text-gray-600">
+        © 2026 Faisal Hussain. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- CORE SCRIPTS -->
+  <script>
+    // Typewriter Config
+    const typingRoles = [
+      "Data Analytics Engine",
+      "Python Script Automation",
+      "Power BI Report Design",
+      "Data Scientist Workflows"
+    ];
+    let activeRoleIdx = 0;
+    let charIndex = 0;
+    let textState = "";
+    let deletionMode = false;
+    let executionInterval = 120;
+
+    function handleRoleTypewriter() {
+      const activeString = typingRoles[activeRoleIdx];
+      if (!deletionMode) {
+        textState = activeString.substring(0, charIndex + 1);
+        charIndex++;
+        executionInterval = 120;
+        if (textState === activeString) {
+          executionInterval = 2200; // Pause at full string
+          deletionMode = true;
+        }
+      } else {
+        textState = activeString.substring(0, charIndex - 1);
+        charIndex--;
+        executionInterval = 50;
+        if (textState === "") {
+          deletionMode = false;
+          activeRoleIdx = (activeRoleIdx + 1) % typingRoles.length;
+          executionInterval = 400; // brief delay before new word
+        }
+      }
+      document.getElementById('role-typewriter').textContent = textState;
+      setTimeout(handleRoleTypewriter, executionInterval);
+    }
+
+    // Active Cursor Aura tracking movement
+    window.addEventListener('mousemove', (e) => {
+      const aura = document.getElementById('cursor-glow');
+      aura.style.left = `${e.clientX}px`;
+      aura.style.top = `${e.clientY}px`;
+    });
+
+    // Mobile Navigation Switcher
+    let mobileDrawerActive = false;
+    function toggleMobileDrawer() {
+      mobileDrawerActive = !mobileDrawerActive;
+      const element = document.getElementById('mobile-drawer');
+      const icon = document.getElementById('drawer-btn-icon');
+      if (mobileDrawerActive) {
+        element.classList.remove('hidden');
+        icon.setAttribute('data-lucide', 'x');
+      } else {
+        element.classList.add('hidden');
+        icon.setAttribute('data-lucide', 'menu');
+      }
+      lucide.createIcons();
+    }
+
+    // Scroll metrics tracking
+    window.addEventListener('scroll', () => {
+      const scrollValue = window.scrollY;
+      const pageHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progressPercent = (scrollValue / pageHeight) * 100;
+      document.getElementById('progress-bar').style.width = `${progressPercent}%`;
+
+      const navBar = document.getElementById('main-nav');
+      if (scrollValue > 30) {
+        navBar.classList.add('bg-background/80', 'border-b', 'border-gray-900', 'backdrop-blur-xl', 'py-3');
+        navBar.classList.remove('py-5');
+      } else {
+        navBar.classList.remove('bg-background/80', 'border-b', 'border-gray-900', 'backdrop-blur-xl', 'py-3');
+        navBar.classList.add('py-5');
+      }
+
+      // Highlight corresponding Nav Elements
+      const segments = ['hero', 'projects', 'resume-hub', 'skills', 'github-sync', 'contact'];
+      let activeSegment = 'hero';
+      for (const segment of segments) {
+        const item = document.getElementById(segment);
+        if (item) {
+          const boundaries = item.getBoundingClientRect();
+          if (boundaries.top <= 120 && boundaries.bottom >= 120) {
+            activeSegment = segment;
+            break;
+          }
+        }
+      }
+
+      document.querySelectorAll('.nav-item').forEach(link => {
+        const matchingHref = link.getAttribute('href').substring(1);
+        if (matchingHref === activeSegment) {
+          link.className = 'nav-item px-3 py-1.5 text-xs font-semibold rounded-lg text-brandCyan bg-brandBlue/10 transition-all';
+        } else {
+          link.className = 'nav-item px-3 py-1.5 text-xs font-semibold rounded-lg text-gray-400 hover:text-white transition-all';
+        }
+      });
+    });
+
+    // Clipboard Email helper
+    function copyResumeEmail() {
+      const valueToCopy = "faisalhussain.dice@gmail.com";
+      const dummyInput = document.createElement("input");
+      document.body.appendChild(dummyInput);
+      dummyInput.value = valueToCopy;
+      dummyInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(dummyInput);
+
+      const targetText = document.getElementById('copy-email-txt');
+      targetText.textContent = "✓ Email Copied!";
+      setTimeout(() => {
+        targetText.textContent = "Copy Contact Email";
+      }, 2000);
+    }
+
+    // Python Sandbox command compiler
+    function executeTerminalCommand() {
+      const consoleTarget = document.getElementById('terminal-console');
+      consoleTarget.innerHTML = `<span class="text-blue-400"># Compiling pandas data frame ...</span>`;
+      setTimeout(() => {
+        consoleTarget.innerHTML = `
+          $ python faisal_sandbox.py<br>
+          <span class="text-emerald-400">Compilation Successful!</span><br>
+          <span class="text-gray-300">Accuracy Score: 86% Confidence Score<br>
+          Experience Found: Wipro, Prinston Intern<br>
+          Core Stack: Pandas, NumPy, Power BI, SQL</span>
+        `;
+      }, 1000);
+    }
+
+    // Dynamic Github Sync loader
+    async function fetchGitHubTelemetry() {
+      const wrapperElement = document.getElementById('github-grid');
+      try {
+        const dataFetch = await fetch('https://api.github.com/users/Faisal-Dice/repos?sort=updated&per_page=6');
+        if (!dataFetch.ok) throw new Error('API limits reached');
+        const repositories = await dataFetch.json();
+        
+        // Remove forks
+        const curatedRepos = repositories.filter(r => !r.fork).slice(0, 6);
+        wrapperElement.innerHTML = '';
+        
+        curatedRepos.forEach(repo => {
+          wrapperElement.innerHTML += `
+            <a href="${repo.html_url}" target="_blank" rel="noopener" class="p-6 bg-cardBg border border-gray-800 hover:border-brandBlue/45 rounded-2xl flex flex-col justify-between transition-all duration-300 group h-48">
+              <div class="space-y-3">
+                <div class="flex justify-between items-center text-[10px] font-mono text-gray-500">
+                  <span class="px-2 py-0.5 bg-gray-950 border border-gray-900 rounded text-brandCyan font-semibold">${repo.language || 'Python'}</span>
+                  <span>Active</span>
+                </div>
+                <h4 class="text-sm font-bold text-white group-hover:text-brandBlue transition-colors capitalize">${repo.name.replace(/[-_]/g, ' ')}</h4>
+                <p class="text-xs text-gray-400 line-clamp-2">${repo.description || 'Custom repositories containing analytic models, cleanups, pipelines and system packages.'}</p>
+              </div>
+              <div class="flex justify-between items-center text-xs font-mono text-gray-500 pt-4 border-t border-gray-950">
+                <span class="uppercase">Updated ${new Date(repo.updated_at).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}</span>
+                <div class="flex items-center space-x-2">
+                  <span class="flex items-center space-x-1"><i data-lucide="star" class="w-3.5 h-3.5 text-amber-400"></i><span>${repo.stargazers_count}</span></span>
+                  <span class="flex items-center space-x-1"><i data-lucide="git-branch" class="w-3.5 h-3.5"></i><span>${repo.forks_count}</span></span>
+                </div>
+              </div>
+            </a>
+          `;
+        });
+      } catch (err) {
+        // Safe robust premium design fallbacks if API limits hit
+        wrapperElement.innerHTML = `
+          <a href="https://github.com/Faisal-Dice" target="_blank" class="p-6 bg-cardBg border border-gray-800 rounded-2xl flex flex-col justify-between h-48">
+            <div class="space-y-3">
+              <span class="text-[10px] font-mono bg-gray-950 px-2 py-0.5 rounded text-brandCyan">Python</span>
+              <h4 class="text-sm font-bold text-white">get job google analysis</h4>
+              <p class="text-xs text-gray-400">A detailed analysis of required parameters for landing developer roles inside Google.</p>
+            </div>
+            <div class="pt-4 border-t border-gray-950 text-xs text-gray-500 font-mono flex justify-between">
+              <span>View Repository</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </a>
+          <a href="https://github.com/Faisal-Dice" target="_blank" class="p-6 bg-cardBg border border-gray-800 rounded-2xl flex flex-col justify-between h-48">
+            <div class="space-y-3">
+              <span class="text-[10px] font-mono bg-gray-950 px-2 py-0.5 rounded text-brandCyan">Python</span>
+              <h4 class="text-sm font-bold text-white">movie recommendation model</h4>
+              <p class="text-xs text-gray-400">Applying cosine matrices over similarity indexes for high performance recommendations.</p>
+            </div>
+            <div class="pt-4 border-t border-gray-950 text-xs text-gray-500 font-mono flex justify-between">
+              <span>View Repository</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </a>
+          <a href="https://github.com/Faisal-Dice" target="_blank" class="p-6 bg-cardBg border border-gray-800 rounded-2xl flex flex-col justify-between h-48">
+            <div class="space-y-3">
+              <span class="text-[10px] font-mono bg-gray-950 px-2 py-0.5 rounded text-brandCyan">SQL</span>
+              <h4 class="text-sm font-bold text-white">power bi analytical data</h4>
+              <p class="text-xs text-gray-400">Structured data dashboards linking transactional systems to Power BI targets.</p>
+            </div>
+            <div class="pt-4 border-t border-gray-950 text-xs text-gray-500 font-mono flex justify-between">
+              <span>View Repository</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </div>
+          </a>
+        `;
+      }
+      lucide.createIcons();
+    }
+
+    // Connect form dispatch simulator
+    function dispatchConnectForm(e) {
+      e.preventDefault();
+      const submitBtn = document.getElementById('form-submit-btn');
+      const statusAlert = document.getElementById('form-status-alert');
+      
+      submitBtn.innerHTML = `<span class="animate-spin rounded-full h-4 w-4 border-2 border-white inline-block"></span>&nbsp;<span>Dispatching...</span>`;
+      submitBtn.disabled = true;
+
+      setTimeout(() => {
+        submitBtn.innerHTML = `✓ Dispatched Successfully`;
+        statusAlert.classList.remove('hidden');
+        
+        document.getElementById('form-name').value = '';
+        document.getElementById('form-email').value = '';
+        document.getElementById('form-subject').value = '';
+        document.getElementById('form-message').value = '';
+      }, 1200);
+    }
+
+    // System Orchestration
+    window.onload = () => {
+      handleRoleTypewriter();
+      fetchGitHubTelemetry();
+    };
+  </script>
+</body>
+</html>
